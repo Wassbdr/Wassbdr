@@ -4,7 +4,7 @@
   <img alt="Career timeline of Wassim Badraoui rendered as a distributed trace: EPITA MSc AI and ML from 2021 to 2026, McKay Brothers 6 months from 2024, Ministère des Armées 11 months from 2025, Devoteam 7 months in 2026." src="https://raw.githubusercontent.com/Wassbdr/Wassbdr/master/trace-light.svg">
 </picture>
 
-I build ML systems and make them survive production. Lately that means Kubernetes reliability: predicting failures, finding root causes, and proving the model actually works on a real cluster.
+I build ML systems and make them survive production. Lately that means Kubernetes reliability: predicting failures, finding root causes, and proving the model actually works on a real cluster. Right now I am the sole engineer, as a freelancer, on a clinical AI tool for a French university hospital.
 
 I care about whether a result holds up. My repos ship their limitations next to their numbers.
 
@@ -37,12 +37,12 @@ I care about whether a result holds up. My repos ship their limitations next to 
 
 ## Elsewhere
 
-Contributor to open source AI infrastructure: a merged PR in [litellm](https://github.com/BerriAI/litellm), plus work on [dspy](https://github.com/stanfordnlp/dspy) and [opentelemetry-rust](https://github.com/open-telemetry/opentelemetry-rust).
+Contributor to open source AI infrastructure: merged fixes in [litellm](https://github.com/BerriAI/litellm) and [opentelemetry-rust](https://github.com/open-telemetry/opentelemetry-rust), the latter a flush and shutdown race condition in the batch span processor.
 
 Also worth a look: a CUDA inference engine written from scratch that beats PyTorch on CNNs by roughly 4x, a 42sh POSIX shell in C, and research on whether a backdoor can survive knowledge distillation into a clean student model. Some of that lives in team or school repos.
 
 ## Contact
 
-Looking for a first full-time ML engineering role in Paris, starting October 2026.
+Looking for a first full-time ML engineering role in Paris. Available immediately.
 
-[LinkedIn](https://www.linkedin.com/in/wassim-badraoui) · [wassim.badraoui@epita.fr](mailto:wassim.badraoui@epita.fr)
+[LinkedIn](https://www.linkedin.com/in/wassim-badraoui) · [wassim.badraoui@yahoo.com](mailto:wassim.badraoui@yahoo.com)
