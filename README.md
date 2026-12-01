@@ -1,48 +1,41 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wassbdr/Wassbdr/master/trace-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wassbdr/Wassbdr/master/trace-light.svg">
-  <img alt="Career timeline of Wassim Badraoui rendered as a distributed trace: EPITA MSc AI and ML from 2021 to 2026, McKay Brothers 6 months from 2024, Ministère des Armées 11 months from 2025, Devoteam 7 months in 2026." src="https://raw.githubusercontent.com/Wassbdr/Wassbdr/master/trace-light.svg">
+  <img alt="Career timeline of Wassim Badraoui rendered as a distributed trace: EPITA Engineering Degree (AI & ML) 2021-2026, McKay Brothers 6 months, Ministère des Armées 11 months, Devoteam 6 months (2026), Hospices Civils de Lyon (since Jul 2026)." src="https://raw.githubusercontent.com/Wassbdr/Wassbdr/master/trace-light.svg">
 </picture>
 
-I build ML systems and make them survive production. Lately that means Kubernetes reliability: predicting failures, finding root causes, and proving the model actually works on a real cluster. Right now I am the sole engineer, as a freelancer, on a clinical AI tool for a French university hospital.
+AI & ML Engineer (EPITA Engineering Degree in AI & ML, Paris). I build ML and LLM systems designed to hold up in production, from offline clinical NLP and Kubernetes reliability pipelines to bare-metal C99 inference. Currently building local clinical AI tools for **Hospices Civils de Lyon**.
 
-I care about whether a result holds up. My repos ship their limitations next to their numbers.
+Every repository below ships reproducible benchmarks and explicit failure boundaries next to its headline numbers.
 
-## Reliability & AIOps
+## Featured systems
 
-| Repo | What it is |
+| Repository | What it does |
 |---|---|
-| [otel-sre-copilot](https://github.com/Wassbdr/otel-sre-copilot) | LangGraph agent that investigates Kubernetes incidents through OpenTelemetry (Prometheus, Tempo, Loki). Ships with a reproducible eval harness against 3 baselines, with Chaos Mesh as ground truth. The full benchmark run is still pending. |
-| [matrix_simple](https://github.com/Wassbdr/matrix_simple) | STA, spatio-temporal GNN for microservice root cause analysis. Selects k suspect nodes first, which drops the cost from O(N²) to O(N+k²). Latency stays flat as the graph grows. |
-| [ewat](https://github.com/Wassbdr/ewat) | Early warning and anomaly typing on K8s microservices. Separates benign drift from real anomalies, then learns a fault ontology. Validated on a live 9-node cluster. |
-| [slcmca](https://github.com/Wassbdr/slcmca) | slacheck. Answers "what SLA can I actually commit to?" for a multi-cloud microservice app, by walking the Datadog APM call graph and finding the critical path. Catches SLOs you promised but cannot hit. |
-| [mlops2](https://github.com/Wassbdr/mlops2) | End-to-end MLOps pipeline: scikit-learn to FastAPI to Docker to a VM, deployed by GitHub Actions. |
+| [medanonymize](https://github.com/Wassbdr/medanonymize) | Offline extraction and pseudonymisation of French clinical PDFs and scans (Tesseract layout + deterministic rules + local synthetic CamemBERT tagger + review UI; **98.5%** held-out recall in **63.6 ms** on independent AP-HP `eds-pseudo` templates, zero network calls). |
+| [slacheck](https://github.com/Wassbdr/slacheck) | Exact BDD availability verifier and minimum-cost repair solver for microservice call graphs, with OTLP/Jaeger/Tempo import, Sloth/Pyrra/OpenSLO export and SARIF GitHub Action (**108/108** infeasible targets caught on public graphs, presented in the ISSRE 2026 industry session). |
+| [sklearn2c](https://github.com/Wassbdr/sklearn2c) | Dependency-free C99 transpiler for 21 scikit-learn estimators and pipelines (`float`, `int16`, `int8`, `--selftest`), verified on Cortex-M0+/M4F/M7 in QEMU (**0 / 283,523** parity mismatches vs `predict()`). |
+| [matrix_simple](https://github.com/Wassbdr/matrix_simple) | Select-Then-Analyze GNN root-cause ranking with its full Kubernetes MLOps stack (FastAPI, Prometheus, MLflow `@champion`/`@challenger` gate, ADWIN/Evidently drift suppression, Helm, SHA-256 manifest; validated in shadow mode on a 9-node RKE2 cluster at Devoteam). |
+| [murmell](https://github.com/Wassbdr/murmell) | Invisible provenance watermark localisation after splicing, inpainting or cropping (TrustMark, WAM, PixelSeal; **1st overall of 44 teams** at the European AI Championship organised by CISPA and Fraunhofer AISEC with Meta). |
+| [condorium](https://github.com/Wassbdr/condorium) | LangGraph multi-agent committee for pairwise proposal comparison (`panel compare`) and two-round idea review with code-enforced anti-sycophancy rules (**79%** held-out accuracy vs **63%** ChatEval, **0%** position-swap flip). |
 
-## LLM & agents
+## Competitions, research & systems
 
-| Repo | What it is |
+| Repository | What it does |
 |---|---|
-| [memento](https://github.com/Wassbdr/memento) | Voice-first memory assistant for Alzheimer patients. RAG plus a knowledge graph, no buttons and no screen, because the interface is the part patients cannot use. |
-| [voicecall](https://github.com/Wassbdr/voicecall) | Voice agent that runs entirely on your machine: faster-whisper, a local Ollama model, Edge TTS, OpenVoice cloning. No API call ever leaves the box. |
-| [arcad](https://github.com/Wassbdr/arcad) | PREDI-Care, multi-agent clinical decision support for rectal cancer strategy. Built at the A.R.CA.D hackathon. |
+| [deezcovery](https://github.com/Wassbdr/deezcovery) | Two-stage playlist continuation funnel over 8.3M tracks (`1,000` candidates -> LightGBM `lambdarank` -> 54 listwise transformers): **1st on the public leaderboard at close (0.213), 2nd overall** at the Deezer x Unaite hackathon. |
+| [ewat](https://github.com/Wassbdr/ewat) | Pre-outage early warning and anomaly typing for Kubernetes microservices (MMD-RFF + STGCN + look-through drift absorption: **1.4%** false-alarm rate on harmless drift across RCAEval RE1/RE2). |
+| [memento](https://github.com/Wassbdr/memento) | Voice-first cognitive memory companion for Alzheimer patients combining Neo4j graph recall, ChromaDB semantic retrieval, Whisper VAD and local TTS. |
+| [prog_diff](https://github.com/Wassbdr/prog_diff) | Reverse-mode autodiff engine written from scratch in NumPy up to `Conv2d`, `BatchNorm` and `Adam`. |
 
-## Systems & fundamentals
+## Open-source contributions
 
-| Repo | What it is |
-|---|---|
-| [sklearn2c](https://github.com/Wassbdr/sklearn2c) | Transpiles a trained scikit-learn model into dependency-free C, so it runs on an Arduino or an STM32. |
-| [abs_arg_dung](https://github.com/Wassbdr/abs_arg_dung) | Dung's abstract argumentation framework, all 7 semantics. Symbolic AI: given who attacks whom, graph theory decides which arguments survive. |
-| [prog_diff](https://github.com/Wassbdr/prog_diff) | An autodiff engine written from scratch in NumPy, up to Conv2d, BatchNorm and Adam. The way to learn what PyTorch does is to rebuild it. |
-| [ct_visualizer](https://github.com/Wassbdr/ct_visualizer) | 2D/3D CT viewer with segmentation overlays, built as a data-quality tool for the PINKCC ovarian cancer challenge, where our team finished 7th of 42. |
-
-## Elsewhere
-
-Contributor to open source AI infrastructure: merged fixes in [litellm](https://github.com/BerriAI/litellm) and [opentelemetry-rust](https://github.com/open-telemetry/opentelemetry-rust), the latter a flush and shutdown race condition in the batch span processor.
-
-Also worth a look: a CUDA inference engine written from scratch that beats PyTorch on CNNs by roughly 4x, a 42sh POSIX shell in C, and research on whether a backdoor can survive knowledge distillation into a clean student model. Some of that lives in team or school repos.
+Merged fixes in upstream AI & observability infrastructure:
+- **[open-telemetry/opentelemetry-rust](https://github.com/open-telemetry/opentelemetry-rust/pull/3558)** (PR #3558): fixed a flush/shutdown race condition in `BatchSpanProcessor`.
+- **[BerriAI/litellm](https://github.com/BerriAI/litellm/pull/31060)** (PR #31060): upstream reliability fix in LiteLLM.
 
 ## Contact
 
-Looking for a first full-time ML engineering role in Paris. Available immediately.
+Open to full-time AI / ML Engineering roles in Paris.
 
-[LinkedIn](https://www.linkedin.com/in/wassim-badraoui) · [wassim.badraoui@yahoo.com](mailto:wassim.badraoui@yahoo.com)
+[LinkedIn](https://www.linkedin.com/in/wassim-badraoui) · [wassim.badraoui07@gmail.com](mailto:wassim.badraoui07@gmail.com)
