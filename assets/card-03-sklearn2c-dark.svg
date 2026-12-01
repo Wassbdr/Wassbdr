@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210" role="img" aria-label="sklearn2c: 0 / 283,523 mismatches vs predict()">
+  <style>
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .fig  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.06em; }
+    .repo { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 18px; font-weight: 700; }
+    .met  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12.5px; font-weight: 700; }
+    .sub  { font-family: 'IBM Plex Sans', -apple-system, sans-serif; font-size: 11px; }
+    .mech { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; }
+    .lim  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; }
+    .mxs  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; font-weight: 600; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.62; } }
+    @keyframes scan { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(48px); } }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    .scan  { animation: scan 4.0s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .scan { animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="538" height="208" rx="10" fill="#0c0d0f" stroke="#282c34"/>
+  <rect x="1" y="1" width="4" height="208" rx="2" fill="#4d9cff"/>
+
+  <!-- Corner crosshairs -->
+  <g stroke="#383e4a" stroke-width="1">
+    <line x1="12" y1="12" x2="18" y2="12"/><line x1="15" y1="9" x2="15" y2="15"/>
+    <line x1="522" y1="12" x2="528" y2="12"/><line x1="525" y1="9" x2="525" y2="15"/>
+    <line x1="12" y1="198" x2="18" y2="198"/><line x1="15" y1="195" x2="15" y2="201"/>
+    <line x1="522" y1="198" x2="528" y2="198"/><line x1="525" y1="195" x2="525" y2="201"/>
+  </g>
+
+  <!-- Header strip -->
+  <text x="26" y="25" class="fig" fill="#6c7484">FIG. 03 // EMBEDDED COMPILER</text>
+  <text x="514" y="25" class="fig" fill="#6c7484" text-anchor="end">C99 · PYTHON</text>
+  <line x1="20" y1="34" x2="520" y2="34" stroke="#282c34"/>
+
+  <!-- Left technical column -->
+  <text x="26" y="64" class="repo" fill="#f4f5f7">sklearn2c</text>
+  <text x="26" y="88" class="met" fill="#4d9cff">0 / 283,523 mismatches vs predict()</text>
+  <text x="26" y="106" class="sub" fill="#a2aab8">3.3 KB Flash · 32 B RAM · zero malloc / zero FPU</text>
+
+  <line x1="26" y1="120" x2="346" y2="120" stroke="#282c34" stroke-dasharray="3 3"/>
+  <text x="26" y="138" class="mech" fill="#f4f5f7">Bit-exact IEEE-754 int32 compares · ARM M0+ compiled</text>
+  <text x="26" y="156" class="lim" fill="#6c7484">Limit: float64 splits cast to float32 on 1-ULP ties</text>
+
+  <!-- Bottom link cue -->
+  <line x1="20" y1="180" x2="520" y2="180" stroke="#282c34"/>
+  <text x="26" y="198" class="fig" fill="#a2aab8">OPEN REPOSITORY -&gt; github.com/Wassbdr/sklearn2c</text>
+
+  <!-- Right miniature schematic -->
+  
+  <g transform="translate(362, 46)">
+    <rect x="0" y="0" width="154" height="114" rx="6" fill="#0e0f13" stroke="#282c34"/>
+    <text x="10" y="16" class="mxs" fill="#6c7484">IEEE-754 INT32 CMP</text>
+    <rect x="10" y="26" width="16" height="20" rx="3" fill="#2e1622" stroke="#f06c9b"/>
+    <text x="15" y="39" class="mxs" fill="#f06c9b">S</text>
+    <rect x="30" y="26" width="42" height="20" rx="3" fill="#2e220d" stroke="#f5b234"/>
+    <text x="36" y="39" class="mxs" fill="#f5b234">EXP 8</text>
+    <rect x="76" y="26" width="68" height="20" rx="3" fill="#14243b" stroke="#4d9cff"/>
+    <text x="84" y="39" class="mxs" fill="#4d9cff">MANT 23</text>
+    <rect x="10" y="56" width="134" height="22" rx="4" fill="#121418" stroke="#4d9cff" class="pulse"/>
+    <text x="17" y="70" class="mxs" fill="#f4f5f7">ARM Cortex-M0+ (0 FPU)</text>
+    <text x="10" y="95" class="mxs" fill="#2dd48c">3.3 KB Flash · 32 B RAM</text>
+    <text x="10" y="107" class="mxs" fill="#6c7484">--selftest PASS 5/5</text>
+  </g>
+</svg>

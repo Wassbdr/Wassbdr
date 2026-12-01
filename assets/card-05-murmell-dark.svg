@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210" role="img" aria-label="murmell: 1st / 44 · 0.8328 hidden test">
+  <style>
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .fig  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.06em; }
+    .repo { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 18px; font-weight: 700; }
+    .met  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12.5px; font-weight: 700; }
+    .sub  { font-family: 'IBM Plex Sans', -apple-system, sans-serif; font-size: 11px; }
+    .mech { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; }
+    .lim  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; }
+    .mxs  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; font-weight: 600; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.62; } }
+    @keyframes scan { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(48px); } }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    .scan  { animation: scan 4.0s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .scan { animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="538" height="208" rx="10" fill="#0c0d0f" stroke="#282c34"/>
+  <rect x="1" y="1" width="4" height="208" rx="2" fill="#f5b234"/>
+
+  <!-- Corner crosshairs -->
+  <g stroke="#383e4a" stroke-width="1">
+    <line x1="12" y1="12" x2="18" y2="12"/><line x1="15" y1="9" x2="15" y2="15"/>
+    <line x1="522" y1="12" x2="528" y2="12"/><line x1="525" y1="9" x2="525" y2="15"/>
+    <line x1="12" y1="198" x2="18" y2="198"/><line x1="15" y1="195" x2="15" y2="201"/>
+    <line x1="522" y1="198" x2="528" y2="198"/><line x1="525" y1="195" x2="525" y2="201"/>
+  </g>
+
+  <!-- Header strip -->
+  <text x="26" y="25" class="fig" fill="#6c7484">FIG. 05 // AI SECURITY</text>
+  <text x="514" y="25" class="fig" fill="#6c7484" text-anchor="end">PYTORCH · HPC</text>
+  <line x1="20" y1="34" x2="520" y2="34" stroke="#282c34"/>
+
+  <!-- Left technical column -->
+  <text x="26" y="64" class="repo" fill="#f4f5f7">murmell</text>
+  <text x="26" y="88" class="met" fill="#f5b234">1st / 44 · 0.8328 hidden test</text>
+  <text x="26" y="106" class="sub" fill="#a2aab8">European AI Championship 2026 (Task 1, watermark seg.)</text>
+
+  <line x1="26" y1="120" x2="346" y2="120" stroke="#282c34" stroke-dasharray="3 3"/>
+  <text x="26" y="138" class="mech" fill="#f4f5f7">3-model multi-scale ensemble · 16 GPUs (JURECA + L40S)</text>
+  <text x="26" y="156" class="lim" fill="#6c7484">Limit: trained on SynthID-style masks, not general watermarks</text>
+
+  <!-- Bottom link cue -->
+  <line x1="20" y1="180" x2="520" y2="180" stroke="#282c34"/>
+  <text x="26" y="198" class="fig" fill="#a2aab8">OPEN REPOSITORY -&gt; github.com/Wassbdr/murmell</text>
+
+  <!-- Right miniature schematic -->
+  
+  <g transform="translate(362, 46)">
+    <rect x="0" y="0" width="154" height="114" rx="6" fill="#0e0f13" stroke="#282c34"/>
+    <text x="10" y="16" class="mxs" fill="#6c7484">WATERMARK MASK (T1)</text>
+    <rect x="12" y="25" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="12" y="36" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="12" y="47" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="12" y="58" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="12" y="69" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="26" y="25" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="26" y="36" width="11" height="8" rx="1.5" fill="#f5b234" stroke="#282c34" class="pulse"/>
+    <rect x="26" y="47" width="11" height="8" rx="1.5" fill="#f5b234" stroke="#282c34" class="pulse"/>
+    <rect x="26" y="58" width="11" height="8" rx="1.5" fill="#f5b234" stroke="#282c34" class="pulse"/>
+    <rect x="26" y="69" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="40" y="25" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="40" y="36" width="11" height="8" rx="1.5" fill="#f5b234" stroke="#282c34" class="pulse"/>
+    <rect x="40" y="47" width="11" height="8" rx="1.5" fill="#f5b234" stroke="#282c34" class="pulse"/>
+    <rect x="40" y="58" width="11" height="8" rx="1.5" fill="#f5b234" stroke="#282c34" class="pulse"/>
+    <rect x="40" y="69" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="54" y="25" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="54" y="36" width="11" height="8" rx="1.5" fill="#f5b234" stroke="#282c34" class="pulse"/>
+    <rect x="54" y="47" width="11" height="8" rx="1.5" fill="#f5b234" stroke="#282c34" class="pulse"/>
+    <rect x="54" y="58" width="11" height="8" rx="1.5" fill="#f5b234" stroke="#282c34" class="pulse"/>
+    <rect x="54" y="69" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="68" y="25" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="68" y="36" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="68" y="47" width="11" height="8" rx="1.5" fill="#f5b234" stroke="#282c34" class="pulse"/>
+    <rect x="68" y="58" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <rect x="68" y="69" width="11" height="8" rx="1.5" fill="#121418" stroke="#282c34"/>
+    <text x="88" y="40" class="mxs" fill="#f5b234">0.8328</text>
+    <text x="88" y="53" class="mxs" fill="#a2aab8">hidden</text>
+    <text x="88" y="66" class="mxs" fill="#6c7484">16 GPUs</text>
+    <text x="10" y="95" class="mxs" fill="#a2aab8">1st / 44 teams · EU AI</text>
+    <text x="10" y="107" class="mxs" fill="#6c7484">JURECA + L40S cluster</text>
+  </g>
+</svg>

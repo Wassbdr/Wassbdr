@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210" role="img" aria-label="slacheck: 108 / 108 infeasible caught · 0 FP">
+  <style>
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .fig  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.06em; }
+    .repo { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 18px; font-weight: 700; }
+    .met  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12.5px; font-weight: 700; }
+    .sub  { font-family: 'IBM Plex Sans', -apple-system, sans-serif; font-size: 11px; }
+    .mech { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; }
+    .lim  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; }
+    .mxs  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; font-weight: 600; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.62; } }
+    @keyframes scan { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(48px); } }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    .scan  { animation: scan 4.0s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .scan { animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="538" height="208" rx="10" fill="#faf9f5" stroke="#d6d4cc"/>
+  <rect x="1" y="1" width="4" height="208" rx="2" fill="#0e925a"/>
+
+  <!-- Corner crosshairs -->
+  <g stroke="#bab8ae" stroke-width="1">
+    <line x1="12" y1="12" x2="18" y2="12"/><line x1="15" y1="9" x2="15" y2="15"/>
+    <line x1="522" y1="12" x2="528" y2="12"/><line x1="525" y1="9" x2="525" y2="15"/>
+    <line x1="12" y1="198" x2="18" y2="198"/><line x1="15" y1="195" x2="15" y2="201"/>
+    <line x1="522" y1="198" x2="528" y2="198"/><line x1="525" y1="195" x2="525" y2="201"/>
+  </g>
+
+  <!-- Header strip -->
+  <text x="26" y="25" class="fig" fill="#686c76">FIG. 02 // FORMAL VERIFICATION</text>
+  <text x="514" y="25" class="fig" fill="#686c76" text-anchor="end">RUST · PYTHON</text>
+  <line x1="20" y1="34" x2="520" y2="34" stroke="#d6d4cc"/>
+
+  <!-- Left technical column -->
+  <text x="26" y="64" class="repo" fill="#101113">slacheck</text>
+  <text x="26" y="88" class="met" fill="#0e925a">108 / 108 infeasible caught · 0 FP</text>
+  <text x="26" y="106" class="sub" fill="#464a52">ISSRE 2026 industry session · 141 ms on 200 services</text>
+
+  <line x1="26" y1="120" x2="346" y2="120" stroke="#d6d4cc" stroke-dasharray="3 3"/>
+  <text x="26" y="138" class="mech" fill="#101113">Exact BDD availability bounds + min-cost SLA repair</text>
+  <text x="26" y="156" class="lim" fill="#686c76">Limit: correlated failures assume shared-component graph</text>
+
+  <!-- Bottom link cue -->
+  <line x1="20" y1="180" x2="520" y2="180" stroke="#d6d4cc"/>
+  <text x="26" y="198" class="fig" fill="#464a52">OPEN REPOSITORY -&gt; github.com/Wassbdr/slacheck</text>
+
+  <!-- Right miniature schematic -->
+  
+  <g transform="translate(362, 46)">
+    <rect x="0" y="0" width="154" height="114" rx="6" fill="#fffffd" stroke="#d6d4cc"/>
+    <text x="10" y="16" class="mxs" fill="#686c76">EXACT BDD DAG</text>
+    <rect x="10" y="28" width="42" height="22" rx="4" fill="#f3f2ec" stroke="#d6d4cc"/>
+    <text x="17" y="42" class="mxs" fill="#101113">web</text>
+    <line x1="52" y1="39" x2="64" y2="39" stroke="#686c76"/>
+    <rect x="64" y="28" width="42" height="22" rx="4" fill="#f3f2ec" stroke="#d6d4cc"/>
+    <text x="72" y="42" class="mxs" fill="#101113">api</text>
+    <line x1="106" y1="39" x2="116" y2="39" stroke="#686c76"/>
+    <rect x="116" y="28" width="28" height="22" rx="4" fill="#dcf4e9" stroke="#0e925a" stroke-width="1.5"/>
+    <text x="122" y="42" class="mxs" fill="#0e925a">db</text>
+    <rect x="10" y="60" width="134" height="22" rx="4" fill="#dcf4e9" stroke="#0e925a" class="pulse"/>
+    <text x="18" y="74" class="mxs" fill="#0e925a">FEASIBLE  99.940%</text>
+    <text x="10" y="96" class="mxs" fill="#464a52">141 ms / 200 svcs</text>
+    <text x="10" y="107" class="mxs" fill="#686c76">Sloth · Pyrra · OpenSLO</text>
+  </g>
+</svg>

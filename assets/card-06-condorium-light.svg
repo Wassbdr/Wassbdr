@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210" role="img" aria-label="condorium: 79% vs 63% ChatEval · 0% flip">
+  <style>
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .fig  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.06em; }
+    .repo { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 18px; font-weight: 700; }
+    .met  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12.5px; font-weight: 700; }
+    .sub  { font-family: 'IBM Plex Sans', -apple-system, sans-serif; font-size: 11px; }
+    .mech { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; }
+    .lim  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; }
+    .mxs  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; font-weight: 600; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.62; } }
+    @keyframes scan { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(48px); } }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    .scan  { animation: scan 4.0s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .scan { animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="538" height="208" rx="10" fill="#faf9f5" stroke="#d6d4cc"/>
+  <rect x="1" y="1" width="4" height="208" rx="2" fill="#7842e0"/>
+
+  <!-- Corner crosshairs -->
+  <g stroke="#bab8ae" stroke-width="1">
+    <line x1="12" y1="12" x2="18" y2="12"/><line x1="15" y1="9" x2="15" y2="15"/>
+    <line x1="522" y1="12" x2="528" y2="12"/><line x1="525" y1="9" x2="525" y2="15"/>
+    <line x1="12" y1="198" x2="18" y2="198"/><line x1="15" y1="195" x2="15" y2="201"/>
+    <line x1="522" y1="198" x2="528" y2="198"/><line x1="525" y1="195" x2="525" y2="201"/>
+  </g>
+
+  <!-- Header strip -->
+  <text x="26" y="25" class="fig" fill="#686c76">FIG. 06 // LLM EVALUATION</text>
+  <text x="514" y="25" class="fig" fill="#686c76" text-anchor="end">PYTHON · SQLITE</text>
+  <line x1="20" y1="34" x2="520" y2="34" stroke="#d6d4cc"/>
+
+  <!-- Left technical column -->
+  <text x="26" y="64" class="repo" fill="#101113">condorium</text>
+  <text x="26" y="88" class="met" fill="#7842e0">79% vs 63% ChatEval · 0% flip</text>
+  <text x="26" y="106" class="sub" fill="#464a52">2,703 tokens / decision · 42% lower cost vs ChatEval</text>
+
+  <line x1="26" y1="120" x2="346" y2="120" stroke="#d6d4cc" stroke-dasharray="3 3"/>
+  <text x="26" y="138" class="mech" fill="#101113">R1 blind -&gt; cap(median + 3) -&gt; R2 disagreements only</text>
+  <text x="26" y="156" class="lim" fill="#686c76">Limit: benchmarked on 4-judge panels; needs verbatim quotes</text>
+
+  <!-- Bottom link cue -->
+  <line x1="20" y1="180" x2="520" y2="180" stroke="#d6d4cc"/>
+  <text x="26" y="198" class="fig" fill="#464a52">OPEN REPOSITORY -&gt; github.com/Wassbdr/condorium</text>
+
+  <!-- Right miniature schematic -->
+  
+  <g transform="translate(362, 46)">
+    <rect x="0" y="0" width="154" height="114" rx="6" fill="#fffffd" stroke="#d6d4cc"/>
+    <text x="10" y="16" class="mxs" fill="#686c76">BLIND PANEL + CAP</text>
+    <circle cx="24" cy="36" r="7" fill="#ede7fc" stroke="#7842e0"/>
+    <circle cx="24" cy="54" r="7" fill="#ede7fc" stroke="#7842e0"/>
+    <circle cx="24" cy="72" r="7" fill="#ede7fc" stroke="#7842e0"/>
+    <text x="21" y="39" class="mxs" fill="#7842e0">1</text>
+    <text x="21" y="57" class="mxs" fill="#7842e0">2</text>
+    <text x="21" y="75" class="mxs" fill="#7842e0">3</text>
+    <line x1="31" y1="36" x2="54" y2="54" stroke="#686c76"/>
+    <line x1="31" y1="54" x2="54" y2="54" stroke="#686c76"/>
+    <line x1="31" y1="72" x2="54" y2="54" stroke="#686c76"/>
+    <rect x="54" y="42" width="44" height="24" rx="4" fill="#f3f2ec" stroke="#7842e0"/>
+    <text x="61" y="57" class="mxs" fill="#101113">med+3</text>
+    <line x1="98" y1="54" x2="112" y2="54" stroke="#7842e0"/>
+    <rect x="112" y="42" width="32" height="24" rx="4" fill="#ede7fc" stroke="#7842e0" class="pulse"/>
+    <text x="118" y="57" class="mxs" fill="#7842e0">79%</text>
+    <text x="10" y="95" class="mxs" fill="#464a52">0% pos. flip · 2,703 tok</text>
+    <text x="10" y="107" class="mxs" fill="#686c76">verified quotes · SQLite</text>
+  </g>
+</svg>

@@ -1,41 +1,131 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wassbdr/Wassbdr/master/trace-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wassbdr/Wassbdr/master/trace-light.svg">
-  <img alt="Career timeline of Wassim Badraoui rendered as a distributed trace: EPITA Engineering Degree (AI & ML) 2021-2026, McKay Brothers 6 months, Ministère des Armées 11 months, Devoteam 6 months (2026), Hospices Civils de Lyon (since Jul 2026)." src="https://raw.githubusercontent.com/Wassbdr/Wassbdr/master/trace-light.svg">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.gif" />
+    <img src="assets/hero-dark.gif" width="100%" alt="Wassim Badraoui: 3D ASCII cutaway manifold, live EWAT MMD2 oscilloscope, and animated technical specimens for sklearn2c, slacheck, medanonymize, murmell, deezcovery, and condorium" />
+  </picture>
+</div>
 
-AI & ML Engineer (EPITA Engineering Degree in AI & ML, Paris). I build ML and LLM systems designed to hold up in production, from offline clinical NLP and Kubernetes reliability pipelines to bare-metal C99 inference. Currently building local clinical AI tools for **Hospices Civils de Lyon**.
+<br />
 
-Every repository below ships reproducible benchmarks and explicit failure boundaries next to its headline numbers.
+**AI & ML Engineer** (EPITA 2026) building production ML systems from offline clinical NLP and formal SLA verification to C99 embedded compilers and AVX2/CUDA kernels. Currently AI Engineer at **Hospices Civils de Lyon**; previously Devoteam Research (Kubernetes AIOps), Ministère des Armées (multimodal RAG), and McKay Brothers (low-latency Rust). Open to a full-time AI / ML engineering role in Paris, available immediately.
 
-## Featured systems
+---
 
-| Repository | What it does |
-|---|---|
-| [medanonymize](https://github.com/Wassbdr/medanonymize) | Offline extraction and pseudonymisation of French clinical PDFs and scans (Tesseract layout + deterministic rules + local synthetic CamemBERT tagger + review UI; **98.5%** held-out recall in **63.6 ms** on independent AP-HP `eds-pseudo` templates, zero network calls). |
-| [slacheck](https://github.com/Wassbdr/slacheck) | Exact BDD availability verifier and minimum-cost repair solver for microservice call graphs, with OTLP/Jaeger/Tempo import, Sloth/Pyrra/OpenSLO export and SARIF GitHub Action (**108/108** infeasible targets caught on public graphs, presented in the ISSRE 2026 industry session). |
-| [sklearn2c](https://github.com/Wassbdr/sklearn2c) | Dependency-free C99 transpiler for 21 scikit-learn estimators and pipelines (`float`, `int16`, `int8`, `--selftest`), verified on Cortex-M0+/M4F/M7 in QEMU (**0 / 283,523** parity mismatches vs `predict()`). |
-| [matrix_simple](https://github.com/Wassbdr/matrix_simple) | Select-Then-Analyze GNN root-cause ranking with its full Kubernetes MLOps stack (FastAPI, Prometheus, MLflow `@champion`/`@challenger` gate, ADWIN/Evidently drift suppression, Helm, SHA-256 manifest; validated in shadow mode on a 9-node RKE2 cluster at Devoteam). |
-| [murmell](https://github.com/Wassbdr/murmell) | Invisible provenance watermark localisation after splicing, inpainting or cropping (TrustMark, WAM, PixelSeal; **1st overall of 44 teams** at the European AI Championship organised by CISPA and Fraunhofer AISEC with Meta). |
-| [condorium](https://github.com/Wassbdr/condorium) | LangGraph multi-agent committee for pairwise proposal comparison (`panel compare`) and two-round idea review with code-enforced anti-sycophancy rules (**79%** held-out accuracy vs **63%** ChatEval, **0%** position-swap flip). |
+### Plate 01 // Flagship Systems (click any plate to open the repository)
 
-## Competitions, research & systems
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Wassbdr/medanonymize">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-01-medanonymize-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-01-medanonymize-light.svg" />
+          <img src="assets/card-01-medanonymize-dark.svg" width="100%" alt="medanonymize: 98.5% recall on AP-HP eds-pseudo held-out, 63.6 ms CPU, 100% offline clinical NLP" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Wassbdr/slacheck">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-02-slacheck-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-02-slacheck-light.svg" />
+          <img src="assets/card-02-slacheck-dark.svg" width="100%" alt="slacheck: 108/108 infeasible public graphs caught, 0 FP, ISSRE 2026 industry session" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Wassbdr/sklearn2c">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-03-sklearn2c-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-03-sklearn2c-light.svg" />
+          <img src="assets/card-03-sklearn2c-dark.svg" width="100%" alt="sklearn2c: 0/283,523 mismatches vs predict(), 3.3 KB Flash, 32 B RAM, bit-exact IEEE-754 int32 compares" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Wassbdr/matrix_simple">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-04-matrix_simple-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-04-matrix_simple-light.svg" />
+          <img src="assets/card-04-matrix_simple-dark.svg" width="100%" alt="matrix_simple: 3.47 ms on 512x512 GEMM, 77.4 GFLOP/s, 125x over naive C, AVX2 FMA + cache blocking" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Wassbdr/murmell">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-05-murmell-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-05-murmell-light.svg" />
+          <img src="assets/card-05-murmell-dark.svg" width="100%" alt="murmell: 1st/44 European AI Championship 2026 Task 1, 0.8328 hidden test, 16 GPUs" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Wassbdr/condorium">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-06-condorium-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-06-condorium-light.svg" />
+          <img src="assets/card-06-condorium-dark.svg" width="100%" alt="condorium: 79% vs 63% ChatEval, 0% position flip, 2,703 tokens/decision" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
-| Repository | What it does |
-|---|---|
-| [deezcovery](https://github.com/Wassbdr/deezcovery) | Two-stage playlist continuation funnel over 8.3M tracks (`1,000` candidates -> LightGBM `lambdarank` -> 54 listwise transformers): **1st on the public leaderboard at close (0.213), 2nd overall** at the Deezer x Unaite hackathon. |
-| [ewat](https://github.com/Wassbdr/ewat) | Pre-outage early warning and anomaly typing for Kubernetes microservices (MMD-RFF + STGCN + look-through drift absorption: **1.4%** false-alarm rate on harmless drift across RCAEval RE1/RE2). |
-| [memento](https://github.com/Wassbdr/memento) | Voice-first cognitive memory companion for Alzheimer patients combining Neo4j graph recall, ChromaDB semantic retrieval, Whisper VAD and local TTS. |
-| [prog_diff](https://github.com/Wassbdr/prog_diff) | Reverse-mode autodiff engine written from scratch in NumPy up to `Conv2d`, `BatchNorm` and `Adam`. |
+> *"Wassim does not settle for applying tools or libraries; he takes the time to dissect underlying mechanisms."*
+>
+> *Jeremy Mechouche, Supervisor, Devoteam Research & Innovation*
 
-## Open-source contributions
+---
 
-Merged fixes in upstream AI & observability infrastructure:
-- **[open-telemetry/opentelemetry-rust](https://github.com/open-telemetry/opentelemetry-rust/pull/3558)** (PR #3558): fixed a flush/shutdown race condition in `BatchSpanProcessor`.
-- **[BerriAI/litellm](https://github.com/BerriAI/litellm/pull/31060)** (PR #31060): upstream reliability fix in LiteLLM.
+### Plate 02 // Distributed Career Trace
 
-## Contact
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="trace-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="trace-light.svg" />
+    <img src="trace-light.svg" width="100%" alt="Career timeline rendered as an OpenTelemetry trace: EPITA 2021-2026, McKay Brothers 6 months, Ministere des Armees 11 months, Devoteam Research 6 months, Hospices Civils de Lyon since July 2026" />
+  </picture>
+</div>
 
-Open to full-time AI / ML Engineering roles in Paris.
+---
 
-[LinkedIn](https://www.linkedin.com/in/wassim-badraoui) · [wassim.badraoui07@gmail.com](mailto:wassim.badraoui07@gmail.com)
+### Plate 03 // Field Log & Upstream Contributions
+
+```text
++---------------------------------------------------------------------------------------------------+
+| SPECIMEN LOG // ADDITIONAL REPOSITORIES, COMPETITIONS & MERGED UPSTREAM WORK                      |
++--------------------+------------------------------------------------------------------------------+
+| deezcovery         | Deezer x Unaite 2026 · 1st on the public leaderboard at close (0.213)        |
+|                    | 8.3M -> 1,000 -> 256 -> 50 funnel · 54 listwise transformers                 |
+|                    | Refused a +0.003 test-order leak on principle                                |
++--------------------+------------------------------------------------------------------------------+
+| ewat               | Kubernetes AIOps (Devoteam Research) · 1.4% false alarms, 0.80 Avg@1         |
+|                    | Online MMD2 drift gate + STA ranker on 9-node RKE2 with 400+ workloads       |
++--------------------+------------------------------------------------------------------------------+
+| memento            | Offline voice-to-knowledge desktop app (Tauri / Rust / Whisper / Ollama)     |
+|                    | Sub-2 s audio capture -> local transcription -> semantic search              |
++--------------------+------------------------------------------------------------------------------+
+| gpu / benchmarks   | C++/CUDA CNN inference (~4x speedup vs PyTorch FP32, shared-mem tiled conv)  |
+|                    | PINKCC medical imaging challenge: 7th / 42 teams                             |
+|                    | H Company Agentic Hackathon (Nov 2026): 2nd place                            |
++--------------------+------------------------------------------------------------------------------+
+| upstream PRs       | open-telemetry/opentelemetry-rust #3558 (merged)                             |
+|                    | BerriAI/litellm #31060 (merged)                                              |
++--------------------+------------------------------------------------------------------------------+
+```
+
+Quick links: [`deezcovery`](https://github.com/Wassbdr/deezcovery) · [`ewat`](https://github.com/Wassbdr/ewat) · [`memento`](https://github.com/Wassbdr/memento) · [`opentelemetry-rust#3558`](https://github.com/open-telemetry/opentelemetry-rust/pull/3558) · [`litellm#31060`](https://github.com/BerriAI/litellm/pull/31060)
+
+---
+
+<p align="center">
+  Paris · Available immediately ·
+  <a href="https://linkedin.com/in/wassim-badraoui">LinkedIn</a> ·
+  <a href="mailto:wassim.badraoui07@gmail.com">wassim.badraoui07@gmail.com</a>
+</p>
