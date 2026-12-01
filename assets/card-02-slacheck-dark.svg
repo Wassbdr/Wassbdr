@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210" role="img" aria-label="slacheck: 108 / 108 infeasible caught · 0 FP">
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210" role="img" aria-label="slacheck: 108/108 infeasible caught · 0 false pos.">
   <style>
     .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .sans { font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
@@ -30,18 +30,18 @@
   </g>
 
   <!-- Header strip -->
-  <text x="26" y="25" class="fig" fill="#6c7484">FIG. 02 // FORMAL VERIFICATION</text>
+  <text x="26" y="25" class="fig" fill="#6c7484">02 // FORMAL VERIFICATION</text>
   <text x="514" y="25" class="fig" fill="#6c7484" text-anchor="end">RUST · PYTHON</text>
   <line x1="20" y1="34" x2="520" y2="34" stroke="#282c34"/>
 
   <!-- Left technical column -->
   <text x="26" y="64" class="repo" fill="#f4f5f7">slacheck</text>
-  <text x="26" y="88" class="met" fill="#2dd48c">108 / 108 infeasible caught · 0 FP</text>
-  <text x="26" y="106" class="sub" fill="#a2aab8">ISSRE 2026 industry session · 141 ms on 200 services</text>
+  <text x="26" y="88" class="met" fill="#2dd48c">108/108 infeasible caught · 0 false pos.</text>
+  <text x="26" y="106" class="sub" fill="#a2aab8">ISSRE 2026 industry session · 141 ms / 200 svcs</text>
 
   <line x1="26" y1="120" x2="346" y2="120" stroke="#282c34" stroke-dasharray="3 3"/>
-  <text x="26" y="138" class="mech" fill="#f4f5f7">Exact BDD availability bounds + min-cost SLA repair</text>
-  <text x="26" y="156" class="lim" fill="#6c7484">Limit: correlated failures assume shared-component graph</text>
+  <text x="26" y="138" class="mech" fill="#f4f5f7">Exact BDD availability bounds + min-cost repair</text>
+  <text x="26" y="156" class="lim" fill="#6c7484">Limit: correlated failures need shared-node graph</text>
 
   <!-- Bottom link cue -->
   <line x1="20" y1="180" x2="520" y2="180" stroke="#282c34"/>

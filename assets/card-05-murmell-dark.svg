@@ -30,18 +30,18 @@
   </g>
 
   <!-- Header strip -->
-  <text x="26" y="25" class="fig" fill="#6c7484">FIG. 05 // AI SECURITY</text>
+  <text x="26" y="25" class="fig" fill="#6c7484">05 // AI SECURITY</text>
   <text x="514" y="25" class="fig" fill="#6c7484" text-anchor="end">PYTORCH · HPC</text>
   <line x1="20" y1="34" x2="520" y2="34" stroke="#282c34"/>
 
   <!-- Left technical column -->
   <text x="26" y="64" class="repo" fill="#f4f5f7">murmell</text>
   <text x="26" y="88" class="met" fill="#f5b234">1st / 44 · 0.8328 hidden test</text>
-  <text x="26" y="106" class="sub" fill="#a2aab8">European AI Championship 2026 (Task 1, watermark seg.)</text>
+  <text x="26" y="106" class="sub" fill="#a2aab8">European AI Championship 2026 (watermark seg.)</text>
 
   <line x1="26" y1="120" x2="346" y2="120" stroke="#282c34" stroke-dasharray="3 3"/>
-  <text x="26" y="138" class="mech" fill="#f4f5f7">3-model multi-scale ensemble · 16 GPUs (JURECA + L40S)</text>
-  <text x="26" y="156" class="lim" fill="#6c7484">Limit: trained on SynthID-style masks, not general watermarks</text>
+  <text x="26" y="138" class="mech" fill="#f4f5f7">3-model multi-scale ensemble · 16 GPUs (JURECA)</text>
+  <text x="26" y="156" class="lim" fill="#6c7484">Limit: trained on SynthID-style masks only</text>
 
   <!-- Bottom link cue -->
   <line x1="20" y1="180" x2="520" y2="180" stroke="#282c34"/>

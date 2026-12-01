@@ -12,7 +12,9 @@
 
 ---
 
-### Plate 01 // Flagship Systems (click any plate to open the repository)
+### Selected Systems
+
+*Click any card to open the repository.*
 
 <table>
   <tr>
@@ -83,7 +85,7 @@
 
 ---
 
-### Plate 02 // Distributed Career Trace
+### Career Timeline
 
 <div align="center">
   <picture>
@@ -95,11 +97,11 @@
 
 ---
 
-### Plate 03 // Field Log & Upstream Contributions
+### More Projects, Competitions & Open Source
 
 ```text
 +---------------------------------------------------------------------------------------------------+
-| SPECIMEN LOG // ADDITIONAL REPOSITORIES, COMPETITIONS & MERGED UPSTREAM WORK                      |
+| ADDITIONAL PROJECTS, COMPETITIONS & MERGED UPSTREAM WORK                                          |
 +--------------------+------------------------------------------------------------------------------+
 | deezcovery         | Deezer x Unaite 2026 · 1st on the public leaderboard at close (0.213)        |
 |                    | 8.3M -> 1,000 -> 256 -> 50 funnel · 54 listwise transformers                 |

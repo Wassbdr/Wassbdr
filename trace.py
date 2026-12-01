@@ -68,7 +68,7 @@ def build(mode: str) -> str:
         f'<line x1="10" y1="{H - 15}" x2="18" y2="{H - 15}"/><line x1="14" y1="{H - 19}" x2="14" y2="{H - 11}"/>'
         f'<line x1="{W - 19}" y1="{H - 15}" x2="{W - 11}" y2="{H - 15}"/><line x1="{W - 15}" y1="{H - 19}" x2="{W - 15}" y2="{H - 11}"/>'
         f'</g>',
-        f'<text x="28" y="25" font-size="11" font-weight="600" fill="{t["ink2"]}">PLATE 02 // DISTRIBUTED CAREER TRACE (OTEL)</text>',
+        f'<text x="28" y="25" font-size="11" font-weight="600" fill="{t["ink2"]}">CAREER TIMELINE // OPENTELEMETRY TRACE</text>',
         f'<text x="{W - 28}" y="25" font-size="11" fill="{t["ink3"]}" text-anchor="end">$ otel trace --service wassim-badraoui --window 2021..2026</text>',
         f'<line x1="20" y1="36" x2="{W - 20}" y2="36" stroke="{t["stroke"]}" stroke-width="1"/>',
     ]

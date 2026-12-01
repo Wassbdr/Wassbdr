@@ -30,7 +30,7 @@
   </g>
 
   <!-- Header strip -->
-  <text x="26" y="25" class="fig" fill="#686c76">FIG. 04 // SYSTEMS &amp; HPC</text>
+  <text x="26" y="25" class="fig" fill="#686c76">04 // SYSTEMS &amp; HPC</text>
   <text x="514" y="25" class="fig" fill="#686c76" text-anchor="end">C99 · AVX2</text>
   <line x1="20" y1="34" x2="520" y2="34" stroke="#d6d4cc"/>
 
@@ -40,7 +40,7 @@
   <text x="26" y="106" class="sub" fill="#464a52">125x over naive C · 11.4x over -O3 · ~70% OpenBLAS</text>
 
   <line x1="26" y1="120" x2="346" y2="120" stroke="#d6d4cc" stroke-dasharray="3 3"/>
-  <text x="26" y="138" class="mech" fill="#101113">4x4 AVX2 FMA micro-kernel · L1/L2/L3 cache blocking</text>
+  <text x="26" y="138" class="mech" fill="#101113">4x4 AVX2 FMA micro-kernel · L1/L2/L3 blocking</text>
   <text x="26" y="156" class="lim" fill="#686c76">Limit: single-threaded CPU; no GPU or batch GEMM</text>
 
   <!-- Bottom link cue -->

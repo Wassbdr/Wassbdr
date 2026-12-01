@@ -30,7 +30,7 @@
   </g>
 
   <!-- Header strip -->
-  <text x="26" y="25" class="fig" fill="#6c7484">FIG. 01 // CLINICAL NLP</text>
+  <text x="26" y="25" class="fig" fill="#6c7484">01 // CLINICAL NLP</text>
   <text x="514" y="25" class="fig" fill="#6c7484" text-anchor="end">PYTHON · OCR</text>
   <line x1="20" y1="34" x2="520" y2="34" stroke="#282c34"/>
 
@@ -40,8 +40,8 @@
   <text x="26" y="106" class="sub" fill="#a2aab8">AP-HP eds-pseudo held-out (vs Presidio 70.4%)</text>
 
   <line x1="26" y1="120" x2="346" y2="120" stroke="#282c34" stroke-dasharray="3 3"/>
-  <text x="26" y="138" class="mech" fill="#f4f5f7">100% offline · 20 entity types · clinical context guards</text>
-  <text x="26" y="156" class="lim" fill="#6c7484">Limit: handwriting / &gt;45 deg skew; synthetic tagger only</text>
+  <text x="26" y="138" class="mech" fill="#f4f5f7">100% offline · 20 entity types · clinical guards</text>
+  <text x="26" y="156" class="lim" fill="#6c7484">Limit: handwriting / &gt;45 deg skew; synthetic tagger</text>
 
   <!-- Bottom link cue -->
   <line x1="20" y1="180" x2="520" y2="180" stroke="#282c34"/>

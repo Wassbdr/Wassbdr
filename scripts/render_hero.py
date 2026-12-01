@@ -112,8 +112,8 @@ def draw_registration_frame(d: ImageDraw.ImageDraw, th: dict, fonts: dict, globa
 
     # Top specimen strip
     d.line([(20, 34), (W - 20, 34)], fill=th["border"], width=1)
-    d.text((28, 12), "PLATE 00 // WASSIM BADRAOUI", font=fonts["mono_b_11"], fill=th["ink2"])
-    d.text((255, 12), "AI & ML ENGINEER · EPITA 2026 · PARIS", font=fonts["mono_r_11"], fill=th["ink3"])
+    d.text((28, 12), "SYSTEMS OVERVIEW // WASSIM BADRAOUI", font=fonts["mono_b_11"], fill=th["ink2"])
+    d.text((295, 12), "AI & ML ENGINEER · EPITA 2026 · PARIS", font=fonts["mono_r_11"], fill=th["ink3"])
 
     pulse = 0.5 + 0.5 * math.sin(global_t * 3.8)
     dot = lerp_c(th["green"], th["ink"], 0.3 * pulse)
@@ -242,21 +242,21 @@ def draw_3d_ascii_manifold(d: ImageDraw.ImageDraw, th: dict, fonts: dict, global
         d.text((vx0 + 292, ly), f"{code}", font=fonts["mono_b_11"], fill=col if act else th["ink3"])
         d.text((vx0 + 314, ly), txt, font=fonts["mono_b_10"] if (act and "mono_b_10" in fonts) else fonts["mono_r_10"], fill=th["ink"] if act else th["ink3"])
 
-    d.text((vx0 + 12, vy0 + vh - 20), "cutaway.manifold(rot_y={:.2f} rad)".format(ay % (2 * math.pi)), font=fonts["mono_r_10"], fill=th["ink3"])
+    d.text((vx0 + 12, vy0 + vh - 20), "stack.layers(rot_y={:.2f} rad)".format(ay % (2 * math.pi)), font=fonts["mono_r_10"], fill=th["ink3"])
 
 
 def draw_oscilloscope(d: ImageDraw.ImageDraw, th: dict, fonts: dict, global_t: float) -> None:
     """Top-right live scrolling EWAT MMD² / anomaly telemetry oscilloscope."""
     x0, y0, x1, y1 = 492, 48, W - 24, 134
     d.rounded_rectangle([x0, y0, x1, y1], radius=8, fill=th["panel"], outline=th["border"])
-    d.text((x0 + 12, y0 + 8), "TELEMETRY // EWAT MMD² DRIFT GATE + STA RANKER", font=fonts["mono_b_11"], fill=th["ink2"])
-    d.text((x1 - 12, y0 + 8), "1.4% FA · 0.80 Avg@1 (RKE2 9-node)", font=fonts["mono_r_10"], fill=th["green"], anchor="ra")
+    d.text((x0 + 12, y0 + 8), "EWAT // KUBERNETES DRIFT & ANOMALY DETECTOR", font=fonts["mono_b_11"], fill=th["ink2"])
+    d.text((x1 - 12, y0 + 8), "1.4% false alarms · 0.80 Avg@1 (RKE2)", font=fonts["mono_r_10"], fill=th["green"], anchor="ra")
 
     # Threshold dashed line
     ty = y0 + 44
     for dx in range(x0 + 12, x1 - 12, 10):
         d.line([(dx, ty), (dx + 5, ty)], fill=th["border"], width=1)
-    d.text((x0 + 14, ty - 13), "eps_99.5", font=fonts["mono_r_10"], fill=th["ink3"])
+    d.text((x0 + 14, ty - 13), "alert threshold (p99.5)", font=fonts["mono_r_10"], fill=th["ink3"])
 
     # Continuous scrolling waveform: calm baseline + benign deploy hump + sharp fault spike
     pts = []
@@ -286,7 +286,7 @@ def draw_specimen_silicon_bdd(d: ImageDraw.ImageDraw, th: dict, fonts: dict, t: 
     """Scene 1: sklearn2c IEEE-754 integer bit-compare + slacheck exact BDD repair."""
     x0, y0, x1, y1 = 492, 148, W - 24, 390
     d.rounded_rectangle([x0, y0, x1, y1], radius=8, fill=th["panel"], outline=th["border"])
-    d.text((x0 + 14, y0 + 10), "SPECIMEN 01 // DETERMINISTIC COMPILERS & EXACT VERIFICATION", font=fonts["mono_b_11"], fill=th["blue"])
+    d.text((x0 + 14, y0 + 10), "01 // DETERMINISTIC COMPILERS & FORMAL VERIFICATION", font=fonts["mono_b_11"], fill=th["blue"])
 
     # Top half: sklearn2c IEEE-754 bit field
     by = y0 + 36
@@ -310,7 +310,7 @@ def draw_specimen_silicon_bdd(d: ImageDraw.ImageDraw, th: dict, fonts: dict, t: 
         d.text((bx + 4, by + 36), ch_b, font=fonts["mono_b_11"], fill=c)
         bx += 18
 
-    d.text((x0 + 26, by + 64), "0 / 283,523 mismatches vs predict()  ·  3.3 KB Flash / 32 B RAM (RF M0+)  ·  --selftest PASS 5/5", font=fonts["mono_b_11"], fill=th["green"])
+    d.text((x0 + 26, by + 64), "0 / 283,523 mismatches vs predict()  ·  3.3 KB Flash / 32 B RAM (Cortex-M0+)  ·  PASS 5/5", font=fonts["mono_b_11"], fill=th["green"])
 
     # Bottom half: slacheck exact BDD repair
     sy = by + 102
@@ -335,14 +335,14 @@ def draw_specimen_silicon_bdd(d: ImageDraw.ImageDraw, th: dict, fonts: dict, t: 
     vtxt = "FEASIBLE  99.940%" if repaired else "INFEASIBLE 99.915%"
     d.rounded_rectangle([vx, sy + 34, x1 - 28, sy + 64], radius=5, fill=th["guard_bg"] if repaired else th["panel"], outline=vcol)
     d.text((vx + 12, sy + 42), vtxt, font=fonts["mono_b_12"], fill=vcol)
-    d.text((x0 + 26, sy + 74), "108/108 infeasible public graphs caught · 0 FP · 141 ms on 200 services · Sloth/Pyrra/OpenSLO export", font=fonts["mono_r_10"], fill=th["ink2"])
+    d.text((x0 + 26, sy + 74), "108/108 infeasible graphs caught · 0 false positives · 141 ms on 200 services · OpenSLO export", font=fonts["mono_r_10"], fill=th["ink2"])
 
 
 def draw_specimen_clinical(d: ImageDraw.ImageDraw, th: dict, fonts: dict, t: float) -> None:
     """Scene 2: medanonymize scan straightening + word-boxes + clinical guards."""
     x0, y0, x1, y1 = 492, 148, W - 24, 390
     d.rounded_rectangle([x0, y0, x1, y1], radius=8, fill=th["panel"], outline=th["border"])
-    d.text((x0 + 14, y0 + 10), "SPECIMEN 02 // OFFLINE CLINICAL NLP (HOSPICES CIVILS DE LYON)", font=fonts["mono_b_11"], fill=th["green"])
+    d.text((x0 + 14, y0 + 10), "02 // OFFLINE CLINICAL NLP (HOSPICES CIVILS DE LYON)", font=fonts["mono_b_11"], fill=th["green"])
 
     stage = 0 if t < 1.1 else (1 if t < 2.1 else 2)
     d.rounded_rectangle([x0 + 14, y0 + 36, x1 - 14, y1 - 14], radius=6, fill=th["well"], outline=th["border"])
@@ -386,7 +386,7 @@ def draw_specimen_arena(d: ImageDraw.ImageDraw, th: dict, fonts: dict, t: float)
     """Scene 3: murmell mask + deezcovery funnel + condorium anti-sycophancy cap."""
     x0, y0, x1, y1 = 492, 148, W - 24, 390
     d.rounded_rectangle([x0, y0, x1, y1], radius=8, fill=th["panel"], outline=th["border"])
-    d.text((x0 + 14, y0 + 10), "SPECIMEN 03 // AI SECURITY, RANKING & CODE-GUARDED LLM EVAL", font=fonts["mono_b_11"], fill=th["amber"])
+    d.text((x0 + 14, y0 + 10), "03 // AI SECURITY, RANKING & LLM EVALUATION", font=fonts["mono_b_11"], fill=th["amber"])
 
     # Left sub-card: murmell animated 8x8 mask
     mx, my = x0 + 14, y0 + 36

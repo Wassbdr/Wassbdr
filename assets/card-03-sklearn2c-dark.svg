@@ -30,7 +30,7 @@
   </g>
 
   <!-- Header strip -->
-  <text x="26" y="25" class="fig" fill="#6c7484">FIG. 03 // EMBEDDED COMPILER</text>
+  <text x="26" y="25" class="fig" fill="#6c7484">03 // EMBEDDED COMPILER</text>
   <text x="514" y="25" class="fig" fill="#6c7484" text-anchor="end">C99 · PYTHON</text>
   <line x1="20" y1="34" x2="520" y2="34" stroke="#282c34"/>
 
@@ -40,7 +40,7 @@
   <text x="26" y="106" class="sub" fill="#a2aab8">3.3 KB Flash · 32 B RAM · zero malloc / zero FPU</text>
 
   <line x1="26" y1="120" x2="346" y2="120" stroke="#282c34" stroke-dasharray="3 3"/>
-  <text x="26" y="138" class="mech" fill="#f4f5f7">Bit-exact IEEE-754 int32 compares · ARM M0+ compiled</text>
+  <text x="26" y="138" class="mech" fill="#f4f5f7">Bit-exact IEEE-754 int32 compares · Cortex-M0+</text>
   <text x="26" y="156" class="lim" fill="#6c7484">Limit: float64 splits cast to float32 on 1-ULP ties</text>
 
   <!-- Bottom link cue -->
