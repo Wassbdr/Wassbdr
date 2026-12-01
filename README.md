@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif" />
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.gif" />
-    <img src="assets/hero-dark.gif" width="100%" alt="Wassim Badraoui: 3D ASCII cutaway manifold, live EWAT MMD2 oscilloscope, and animated technical specimens for sklearn2c, slacheck, medanonymize, murmell, deezcovery, and condorium" />
+    <img src="assets/hero-dark.gif" width="100%" alt="Wassim Badraoui Character Select HUD: 3D ASCII core, passive perks, 3 cycling technical builds, hackathon trophies, and live EWAT drift detector" />
   </picture>
 </div>
 
@@ -12,9 +12,9 @@
 
 ---
 
-### Selected Systems
+### Loadout // Selected Systems
 
-*Click any card to open the repository.*
+*Click any module to open the repository.*
 
 <table>
   <tr>
@@ -72,7 +72,7 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/card-06-condorium-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/card-06-condorium-light.svg" />
-          <img src="assets/card-06-condorium-dark.svg" width="100%" alt="condorium: 79% vs 63% ChatEval, 0% position flip, 2,703 tokens/decision" />
+          <img src="assets/card-06-condorium-dark.svg" width="100%" alt="condorium: 79% vs 63% ChatEval, 0% order flip, 2,703 tokens/decision" />
         </picture>
       </a>
     </td>
@@ -85,23 +85,23 @@
 
 ---
 
-### Career Timeline
+### Career Splits
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="trace-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="trace-light.svg" />
-    <img src="trace-light.svg" width="100%" alt="Career timeline rendered as an OpenTelemetry trace: EPITA 2021-2026, McKay Brothers 6 months, Ministere des Armees 11 months, Devoteam Research 6 months, Hospices Civils de Lyon since July 2026" />
+    <img src="trace-light.svg" width="100%" alt="Career splits rendered as an OpenTelemetry trace: EPITA 2021-2026, McKay Brothers 6 months, Ministere des Armees 11 months, Devoteam Research 6 months, Hospices Civils de Lyon since July 2026" />
   </picture>
 </div>
 
 ---
 
-### More Projects, Competitions & Open Source
+### Trophy Room & More Projects
 
 ```text
 +---------------------------------------------------------------------------------------------------+
-| ADDITIONAL PROJECTS, COMPETITIONS & MERGED UPSTREAM WORK                                          |
+| ADDITIONAL PROJECTS, HACKATHONS & MERGED UPSTREAM WORK                                            |
 +--------------------+------------------------------------------------------------------------------+
 | deezcovery         | Deezer x Unaite 2026 · 1st on the public leaderboard at close (0.213)        |
 |                    | 8.3M -> 1,000 -> 256 -> 50 funnel · 54 listwise transformers                 |

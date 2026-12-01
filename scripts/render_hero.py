@@ -1,14 +1,5 @@
 #!/usr/bin/env python3
-"""Render a Swiss-technical animated Hero GIF (dark & light) for Wassbdr/Wassbdr.
-
-Features:
-- Real-time 3D rotating layered manifold projected into an ASCII density shader (left)
-- Live scrolling EWAT MMD² / anomaly oscilloscope waveform (top right)
-- 3 animated cutaway specimen plates:
-    1) IEEE-754 int32 bit-compare (sklearn2c) + BDD repair (slacheck)
-    2) Skewed French clinical scan straightening + clinical guard shield (medanonymize)
-    3) 128x128 watermark mask + 8.3M->50 funnel + anti-sycophancy cap (murmell/deezcovery/condorium)
-"""
+"""Render a high-legibility Character Select / Tactical HUD Hero GIF (dark & light)."""
 
 from __future__ import annotations
 
@@ -23,66 +14,65 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 FONT_DIR = Path("/home/wass/maturation-v2/slcmca/showcase/video/fonts")
 
-W, H = 1200, 440
-FPS = 15
-SCENE_SEC = 3.5
+# 1000x520 scales nearly 1:1 on GitHub (~896px) so all text stays crisp and large.
+W, H = 1000, 520
+FPS = 14
+SCENE_SEC = 3.4
 N_SCENES = 3
 TOTAL_FRAMES = int(FPS * SCENE_SEC * N_SCENES)
 
 THEMES = {
     "dark": {
-        "bg": (12, 13, 15),
-        "panel": (18, 20, 24),
-        "well": (14, 15, 19),
-        "border": (40, 44, 52),
-        "tick": (56, 62, 74),
-        "ink": (244, 245, 247),
-        "ink2": (162, 170, 184),
-        "ink3": (100, 108, 122),
-        "blue": (77, 156, 255),
-        "green": (45, 212, 140),
-        "amber": (245, 178, 52),
-        "pink": (240, 108, 155),
-        "red": (244, 92, 104),
-        "purple": (167, 139, 250),
-        "tag_bg": (22, 38, 62),
-        "guard_bg": (18, 44, 34),
+        "bg": (9, 11, 16),
+        "scan": (13, 16, 23),
+        "panel": (15, 19, 28),
+        "well": (11, 14, 21),
+        "border": (42, 52, 72),
+        "ink": (244, 247, 252),
+        "ink2": (172, 184, 204),
+        "ink3": (114, 128, 152),
+        "cyan": (56, 196, 255),
+        "green": (40, 230, 142),
+        "gold": (248, 186, 48),
+        "pink": (244, 96, 152),
+        "purple": (172, 136, 255),
+        "cyan_bg": (16, 38, 56),
+        "green_bg": (14, 44, 34),
+        "gold_bg": (46, 35, 14),
     },
     "light": {
-        "bg": (250, 249, 245),
-        "panel": (243, 242, 236),
-        "well": (255, 255, 253),
-        "border": (214, 212, 204),
-        "tick": (186, 184, 174),
-        "ink": (16, 17, 19),
-        "ink2": (70, 74, 82),
-        "ink3": (104, 108, 118),
-        "blue": (30, 102, 214),
-        "green": (14, 146, 90),
-        "amber": (198, 120, 10),
-        "pink": (200, 52, 110),
-        "red": (210, 48, 62),
-        "purple": (120, 66, 224),
-        "tag_bg": (224, 236, 252),
-        "guard_bg": (220, 244, 233),
+        "bg": (246, 247, 250),
+        "scan": (240, 242, 247),
+        "panel": (255, 255, 255),
+        "well": (242, 244, 249),
+        "border": (196, 204, 218),
+        "ink": (14, 18, 26),
+        "ink2": (60, 70, 86),
+        "ink3": (96, 108, 126),
+        "cyan": (2, 118, 196),
+        "green": (12, 142, 84),
+        "gold": (184, 110, 6),
+        "pink": (196, 42, 102),
+        "purple": (114, 60, 214),
+        "cyan_bg": (222, 240, 252),
+        "green_bg": (218, 245, 232),
+        "gold_bg": (252, 238, 208),
     },
 }
 
 
 def load_fonts() -> dict[str, ImageFont.FreeTypeFont]:
     return {
-        "disp": ImageFont.truetype(str(FONT_DIR / "IBMPlexSans-SemiBold.ttf"), 30),
-        "sans_b_15": ImageFont.truetype(str(FONT_DIR / "IBMPlexSans-SemiBold.ttf"), 15),
-        "sans_m_13": ImageFont.truetype(str(FONT_DIR / "IBMPlexSans-Medium.ttf"), 13),
-        "sans_r_12": ImageFont.truetype(str(FONT_DIR / "IBMPlexSans-Regular.ttf"), 12),
+        "disp": ImageFont.truetype(str(FONT_DIR / "IBMPlexSans-SemiBold.ttf"), 28),
+        "mono_b_16": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-SemiBold.ttf"), 16),
+        "mono_b_14": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-SemiBold.ttf"), 14),
+        "mono_r_13": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-Regular.ttf"), 13),
         "mono_b_13": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-SemiBold.ttf"), 13),
         "mono_b_12": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-SemiBold.ttf"), 12),
         "mono_r_12": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-Regular.ttf"), 12),
         "mono_b_11": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-SemiBold.ttf"), 11),
         "mono_r_11": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-Regular.ttf"), 11),
-        "mono_b_10": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-SemiBold.ttf"), 10),
-        "mono_r_10": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-Regular.ttf"), 10),
-        "ascii": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-SemiBold.ttf"), 11),
+        "ascii": ImageFont.truetype(str(FONT_DIR / "IBMPlexMono-SemiBold.ttf"), 12),
     }
 
 
@@ -95,393 +85,283 @@ def lerp_c(c1: tuple[int, int, int], c2: tuple[int, int, int], a: float) -> tupl
     )
 
 
-def draw_registration_frame(d: ImageDraw.ImageDraw, th: dict, fonts: dict, global_t: float) -> None:
-    d.rounded_rectangle([1, 1, W - 2, H - 2], radius=10, fill=th["bg"], outline=th["border"], width=1)
-
-    # Drafting millimeter ticks along top and bottom margins
-    for tx in range(36, W - 36, 20):
-        long_t = (tx - 36) % 100 == 0
-        h_t = 6 if long_t else 3
-        d.line([(tx, 1), (tx, 1 + h_t)], fill=th["tick"], width=1)
-        d.line([(tx, H - 2), (tx, H - 2 - h_t)], fill=th["tick"], width=1)
-
-    # Corner crosshairs
-    for cx, cy in ((14, 14), (W - 15, 14), (14, H - 15), (W - 15, H - 15)):
-        d.line([(cx - 4, cy), (cx + 4, cy)], fill=th["ink3"], width=1)
-        d.line([(cx, cy - 4), (cx, cy + 4)], fill=th["ink3"], width=1)
-
-    # Top specimen strip
-    d.line([(20, 34), (W - 20, 34)], fill=th["border"], width=1)
-    d.text((28, 12), "SYSTEMS OVERVIEW // WASSIM BADRAOUI", font=fonts["mono_b_11"], fill=th["ink2"])
-    d.text((295, 12), "AI & ML ENGINEER · EPITA 2026 · PARIS", font=fonts["mono_r_11"], fill=th["ink3"])
-
-    pulse = 0.5 + 0.5 * math.sin(global_t * 3.8)
-    dot = lerp_c(th["green"], th["ink"], 0.3 * pulse)
-    d.ellipse([W - 226, 15, W - 218, 23], fill=dot)
-    d.text((W - 211, 12), "OPEN TO CDI · AVAILABLE NOW", font=fonts["mono_b_11"], fill=th["green"])
-
-    # Vertical technical rule
-    d.line([(472, 34), (472, H - 36)], fill=th["border"], width=1)
-
-    # Bottom engineering spec footer
-    d.line([(20, H - 36), (W - 20, H - 36)], fill=th["border"], width=1)
-    specs = [
-        ("HCL", "Clinical AI", th["amber"], 28),
-        ("DEVOTEAM", "RKE2 AIOps", th["pink"], 178),
-        ("MINARM", "Multimodal RAG", th["green"], 354),
-        ("MCKAY", "Rust 50x sim", th["blue"], 534),
-        ("NOV '26", "1st/44 EU AI Champ · 1st public LB Deezer · 2nd H Company", th["ink2"], 700),
+def chamfer_poly(x0: int, y0: int, x1: int, y1: int, ch: int = 10) -> list[tuple[int, int]]:
+    return [
+        (x0 + ch, y0),
+        (x1 - ch, y0),
+        (x1, y0 + ch),
+        (x1, y1 - ch),
+        (x1 - ch, y1),
+        (x0 + ch, y1),
+        (x0, y1 - ch),
+        (x0, y0 + ch),
     ]
-    for tag, val, col, sx in specs:
-        d.rectangle([sx, H - 24, sx + 3, H - 12], fill=col)
-        d.text((sx + 9, H - 24), tag, font=fonts["mono_b_10"], fill=th["ink"])
-        tw = d.textlength(tag, font=fonts["mono_b_10"])
-        d.text((sx + 15 + tw, H - 24), val, font=fonts["mono_r_10"], fill=th["ink3"])
 
 
-def draw_3d_ascii_manifold(d: ImageDraw.ImageDraw, th: dict, fonts: dict, global_t: float, scene_idx: int) -> None:
-    """Project a real 3D rotating layered cube + inner core into crisp ASCII characters."""
-    # Title block
-    d.text((28, 48), "WASSIM BADRAOUI", font=fonts["disp"], fill=th["ink"])
-    d.text((28, 86), "Open the black box. Measure what holds. Ship it.", font=fonts["sans_m_13"], fill=th["ink2"])
+def draw_hud_box(
+    d: ImageDraw.ImageDraw,
+    x0: int,
+    y0: int,
+    x1: int,
+    y1: int,
+    fill: tuple[int, int, int],
+    outline: tuple[int, int, int],
+    ch: int = 10,
+    width: int = 1,
+) -> None:
+    pts = chamfer_poly(x0, y0, x1, y1, ch)
+    d.polygon(pts, fill=fill, outline=outline)
+    if width > 1:
+        for i in range(len(pts)):
+            d.line([pts[i], pts[(i + 1) % len(pts)]], fill=outline, width=width)
 
-    # 3D ASCII Viewport
-    vx0, vy0, vw, vh = 28, 114, 422, 276
-    d.rounded_rectangle([vx0, vy0, vx0 + vw, vy0 + vh], radius=8, fill=th["well"], outline=th["border"])
 
-    cols, rows = 48, 21
-    cw, ch = 8.4, 12.2
-    ox, oy = vx0 + 10, vy0 + 12
+def draw_frame(d: ImageDraw.ImageDraw, th: dict, fonts: dict, global_t: float) -> None:
+    d.rectangle([0, 0, W, H], fill=th["bg"])
+    draw_hud_box(d, 5, 5, W - 6, H - 6, fill=th["bg"], outline=th["border"], ch=14, width=1)
+    for y in range(10, H - 10, 4):
+        d.line([(10, y), (W - 10, y)], fill=th["scan"], width=1)
 
-    # Z-buffer of (depth, char, color_key)
-    buf: dict[tuple[int, int], tuple[float, str, str]] = {}
+    for bx, by, dx, dy in ((14, 14, 1, 1), (W - 15, 14, -1, 1), (14, H - 15, 1, -1), (W - 15, H - 15, -1, -1)):
+        d.line([(bx, by), (bx + dx * 20, by)], fill=th["cyan"], width=2)
+        d.line([(bx, by), (bx, by + dy * 20)], fill=th["cyan"], width=2)
 
-    ay = global_t * 0.75
-    ax = 0.48 + 0.14 * math.sin(global_t * 0.5)
-    cos_y, sin_y = math.cos(ay), math.sin(ay)
-    cos_x, sin_x = math.cos(ax), math.sin(ax)
+    # Top HUD bar
+    d.line([(20, 44), (W - 20, 44)], fill=th["border"], width=1)
+    d.rectangle([26, 16, 35, 34], fill=th["cyan"])
+    d.text((44, 16), "CHARACTER SELECT // P1 READY", font=fonts["mono_b_14"], fill=th["cyan"])
+    d.text((340, 17), "AI & ML ENGINEER · EPITA '26", font=fonts["mono_r_13"], fill=th["ink2"])
+
+    pulse = 0.5 + 0.5 * math.sin(global_t * 4.0)
+    dot = lerp_c(th["green"], th["ink"], 0.3 * pulse)
+    d.ellipse([W - 252, 20, W - 242, 30], fill=dot)
+    d.text((W - 234, 16), "PARIS · AVAILABLE NOW", font=fonts["mono_b_13"], fill=th["green"])
+
+    # Bottom HUD bar
+    d.line([(20, H - 42), (W - 20, H - 42)], fill=th["border"], width=1)
+    d.text((26, H - 31), "SPLITS:", font=fonts["mono_b_12"], fill=th["cyan"])
+    d.text((90, H - 31), "McKay (Rust) -> MinArm (RAG) -> Devoteam (K8s) -> HCL (Clinical AI)", font=fonts["mono_r_12"], fill=th["ink2"])
+    blink = th["gold"] if int(global_t * 2.0) % 2 == 0 else th["ink3"]
+    d.text((W - 26, H - 31), "[ CLICK CARDS BELOW ]", font=fonts["mono_b_12"], fill=blink, anchor="ra")
+
+
+def draw_left_character(d: ImageDraw.ImageDraw, th: dict, fonts: dict, global_t: float, scene_idx: int) -> None:
+    """Left column: Identity + 3D ASCII Core + Off-the-Clock Perks + Trophy Case."""
+    x0, y0, x1, y1 = 22, 58, 354, H - 54
+    draw_hud_box(d, x0, y0, x1, y1, fill=th["panel"], outline=th["border"], ch=10)
+
+    d.text((x0 + 16, y0 + 12), "WASSIM BADRAOUI", font=fonts["disp"], fill=th["ink"])
+    d.text((x0 + 16, y0 + 48), "AI Engineer · Hospices Civils de Lyon", font=fonts["mono_r_12"], fill=th["cyan"])
+
+    # 3D ASCII Core Viewport
+    vx0, vy0, vx1, vy1 = x0 + 16, y0 + 72, x1 - 16, y0 + 216
+    draw_hud_box(d, vx0, vy0, vx1, vy1, fill=th["well"], outline=th["border"], ch=8)
+
+    cols, rows = 30, 10
+    cw, ch_px = 9.4, 13.0
+    ox, oy = vx0 + 10, vy0 + 8
+    buf: dict[tuple[int, int], tuple[float, str, tuple[int, int, int]]] = {}
+
+    ay = global_t * 0.95
+    ax = 0.44 + 0.16 * math.sin(global_t * 0.7)
+    cy, sy = math.cos(ay), math.sin(ay)
+    cx, sx = math.cos(ax), math.sin(ax)
+    accent = [th["cyan"], th["green"], th["gold"]][scene_idx]
 
     def proj(x: float, y: float, z: float) -> tuple[int, int, float]:
-        # Rotate Y then X
-        rx = x * cos_y + z * sin_y
-        rz = -x * sin_y + z * cos_y
-        ry = y * cos_x - rz * sin_x
-        rz2 = y * sin_x + rz * cos_x
-        dist = 3.8
-        scale = dist / (dist - rz2)
-        sx = int(cols * 0.35 + rx * scale * 9.6)
-        sy = int(rows * 0.49 + ry * scale * 5.4)
-        return sx, sy, rz2
+        rx = x * cy + z * sy
+        rz = -x * sy + z * cy
+        ry = y * cx - rz * sx
+        rz2 = y * sx + rz * cx
+        sc = 3.5 / (3.5 - rz2)
+        return int(cols * 0.5 + rx * sc * 7.8), int(rows * 0.5 + ry * sc * 3.5), rz2
 
-    def plot(x: float, y: float, z: float, ch_sym: str, ckey: str) -> None:
-        sx, sy, depth = proj(x, y, z)
-        if 0 <= sx < cols and 0 <= sy < rows:
-            prev = buf.get((sx, sy))
-            if prev is None or depth > prev[0]:
-                buf[(sx, sy)] = (depth, ch_sym, ckey)
+    def plot(x: float, y: float, z: float, sym: str, col: tuple[int, int, int]) -> None:
+        px, py, dz = proj(x, y, z)
+        if 0 <= px < cols and 0 <= py < rows:
+            prev = buf.get((px, py))
+            if prev is None or dz > prev[0]:
+                buf[(px, py)] = (dz, sym, col)
 
-    # Outer wireframe cube edges
-    verts = [(sx, sy, sz) for sx in (-1.0, 1.0) for sy in (-0.95, 0.95) for sz in (-1.0, 1.0)]
-    edges = [
-        (0, 1), (2, 3), (4, 5), (6, 7),
-        (0, 2), (1, 3), (4, 6), (5, 7),
-        (0, 4), (1, 5), (2, 6), (3, 7),
+    oct_v = [(0, -1.1, 0), (0, 1.1, 0), (-1.05, 0, 0), (1.05, 0, 0), (0, 0, -1.05), (0, 0, 1.05)]
+    oct_e = [
+        (0, 2), (0, 3), (0, 4), (0, 5),
+        (1, 2), (1, 3), (1, 4), (1, 5),
+        (2, 4), (4, 3), (3, 5), (5, 2),
     ]
-    for a, b in edges:
-        x1, y1, z1 = verts[a]
-        x2, y2, z2 = verts[b]
-        for s in range(19):
-            u = s / 18.0
-            px = x1 + (x2 - x1) * u
-            py = y1 + (y2 - y1) * u
-            pz = z1 + (z2 - z1) * u
-            ch_sym = "+" if s in (0, 18) else ("·" if s % 2 == 0 else ":")
-            plot(px, py, pz, ch_sym, "ink3")
+    for a, b in oct_e:
+        x_a, y_a, z_a = oct_v[a]
+        x_b, y_b, z_b = oct_v[b]
+        for s in range(13):
+            u = s / 12.0
+            plot(x_a + (x_b - x_a) * u, y_a + (y_b - y_a) * u, z_a + (z_b - z_a) * u, "+" if s in (0, 12) else ":", th["ink2"])
 
-    # 3 internal cutaway horizontal planes (the "écorché" layers)
-    layer_specs = [
-        (-0.55, "blue", 0),
-        (0.00, "green", 1),
-        (0.55, "amber", 2),
+    for k in range(24):
+        ang = (k / 24.0) * 2 * math.pi + global_t * 1.2
+        plot(0.62 * math.cos(ang), 0.16 * math.sin(ang * 2), 0.62 * math.sin(ang), "#" if k % 3 == 0 else "*", accent)
+
+    for (px, py), (dz, sym, base_c) in buf.items():
+        col = lerp_c(th["border"], base_c, max(0.25, min(1.0, (dz + 1.3) / 2.4)))
+        d.text((ox + px * cw, oy + py * ch_px), sym, font=fonts["ascii"], fill=col)
+
+    # Passive Perks
+    py0 = y0 + 226
+    d.text((x0 + 16, py0), "PASSIVE PERKS", font=fonts["mono_b_12"], fill=th["ink3"])
+    perks = [("35mm Photo", "Cinema (Cannes)"), ("Piano", "Running · Hackathons")]
+    for i, (p1, p2) in enumerate(perks):
+        ry = py0 + 20 + i * 28
+        draw_hud_box(d, x0 + 16, ry, x0 + 132, ry + 23, fill=th["well"], outline=th["border"], ch=4)
+        d.text((x0 + 24, ry + 4), p1, font=fonts["mono_r_11"], fill=th["ink2"])
+        draw_hud_box(d, x0 + 140, ry, x1 - 16, ry + 23, fill=th["well"], outline=th["border"], ch=4)
+        d.text((x0 + 148, ry + 4), p2, font=fonts["mono_r_11"], fill=th["ink2"])
+
+    # Trophy Case compact
+    ty0 = py0 + 82
+    d.line([(x0 + 16, ty0), (x1 - 16, ty0)], fill=th["border"], width=1)
+    d.text((x0 + 16, ty0 + 8), "HACKATHON TROPHIES", font=fonts["mono_b_12"], fill=th["gold"])
+    trophies = [
+        ("1ST/44", "European AI Champ '26", th["gold"]),
+        ("1ST LB", "Deezer x Unaite (0.213)", th["pink"]),
+        ("2ND", "H Company Agentic '26", th["cyan"]),
     ]
-    for ly, lcol, lid in layer_specs:
-        active = lid == scene_idx
-        step = 0.25 if active else 0.36
-        u = -0.82
-        while u <= 0.83:
-            v = -0.82
-            while v <= 0.83:
-                if active:
-                    edge_pt = abs(u) > 0.65 or abs(v) > 0.65
-                    sym = "#" if edge_pt else "*"
-                    plot(u, ly, v, sym, lcol)
-                else:
-                    if abs(u) > 0.6 or abs(v) > 0.6:
-                        plot(u, ly, v, ":", "ink3")
-                v += step
-            u += step
+    for i, (rk, nm, col) in enumerate(trophies):
+        ry = ty0 + 30 + i * 25
+        draw_hud_box(d, x0 + 16, ry, x0 + 80, ry + 20, fill=th["well"], outline=col, ch=4)
+        d.text((x0 + 48, ry + 10), rk, font=fonts["mono_b_11"], fill=col, anchor="mm")
+        d.text((x0 + 90, ry + 3), nm, font=fonts["mono_r_12"], fill=th["ink"])
 
-    # Render ASCII buffer
-    for (sx, sy), (depth, sym, ckey) in buf.items():
-        base_col = th[ckey]
-        if ckey == "ink3":
-            col = lerp_c(th["border"], th["ink2"], (depth + 1.5) / 3.0)
-        else:
-            col = lerp_c(th["ink3"], base_col, 0.45 + 0.55 * max(0.0, min(1.0, (depth + 1.2) / 2.4)))
-        d.text((ox + sx * cw, oy + sy * ch), sym, font=fonts["ascii"], fill=col)
 
-    # Crisp layer legend on right side inside ASCII viewport
-    labels = [
-        ("L1", "SILICON · BDD", th["blue"], 0),
-        ("L2", "CLINICAL · OCR", th["green"], 1),
-        ("L3", "VISION · EVAL", th["amber"], 2),
+def draw_right_loadout(d: ImageDraw.ImageDraw, th: dict, fonts: dict, global_t: float, scene_idx: int, local_t: float) -> None:
+    """Right panel (wide 610px): 3 selectable Builds with big readable typography + live signal."""
+    x0, y0, x1, y1 = 370, 58, W - 22, H - 54
+    draw_hud_box(d, x0, y0, x1, y1, fill=th["panel"], outline=th["border"], ch=10)
+
+    tabs = [
+        ("01 SILICON & BDD", th["cyan"], th["cyan_bg"]),
+        ("02 CLINICAL & AIOPS", th["green"], th["green_bg"]),
+        ("03 ARENA & EVAL", th["gold"], th["gold_bg"]),
     ]
-    for i, (code, txt, col, lid) in enumerate(labels):
-        ly = vy0 + 18 + i * 24
-        act = lid == scene_idx
-        d.text((vx0 + 292, ly), f"{code}", font=fonts["mono_b_11"], fill=col if act else th["ink3"])
-        d.text((vx0 + 314, ly), txt, font=fonts["mono_b_10"] if (act and "mono_b_10" in fonts) else fonts["mono_r_10"], fill=th["ink"] if act else th["ink3"])
+    tw = (x1 - x0 - 40) // 3
+    for i, (lbl, col, bg_c) in enumerate(tabs):
+        tx = x0 + 14 + i * (tw + 6)
+        act = i == scene_idx
+        draw_hud_box(d, tx, y0 + 14, tx + tw, y0 + 44, fill=bg_c if act else th["well"], outline=col if act else th["border"], ch=6, width=2 if act else 1)
+        prefix = "> " if act else "  "
+        d.text((tx + 10, y0 + 21), prefix + lbl, font=fonts["mono_b_12"], fill=col if act else th["ink3"])
 
-    d.text((vx0 + 12, vy0 + vh - 20), "stack.layers(rot_y={:.2f} rad)".format(ay % (2 * math.pi)), font=fonts["mono_r_10"], fill=th["ink3"])
+    by0 = y0 + 58
+    if scene_idx == 0:
+        title = "BUILD 01 // COMPILERS, SIMD & FORMAL VERIFICATION"
+        acc = th["cyan"]
+        items = [
+            ("sklearn2c", "0 / 283,523 mismatches · 3.3 KB Flash · 32 B RAM (M0+)", 0.98, th["cyan"]),
+            ("slacheck", "108/108 infeasible caught · 0 false pos · ISSRE '26", 0.95, th["green"]),
+            ("matrix_simple", "3.47 ms 512x512 GEMM · 77.4 GFLOP/s · 125x vs naive", 0.88, th["pink"]),
+        ]
+    elif scene_idx == 1:
+        title = "BUILD 02 // CLINICAL NLP & KUBERNETES AIOPS"
+        acc = th["green"]
+        items = [
+            ("medanonymize", "98.5% recall AP-HP eds-pseudo · 63.6 ms CPU · 0 sockets", 0.98, th["green"]),
+            ("ewat", "1.4% false alarms · 0.80 Avg@1 on 9-node RKE2", 0.90, th["cyan"]),
+            ("memento", "Offline voice-to-knowledge · Tauri/Rust + Whisper", 0.84, th["purple"]),
+        ]
+    else:
+        title = "BUILD 03 // AI SECURITY, RANKING & LLM EVALUATION"
+        acc = th["gold"]
+        items = [
+            ("murmell", "1st / 44 European AI Champ · 0.8328 hidden · 16 GPUs", 0.99, th["gold"]),
+            ("deezcovery", "1st public LB (0.213) · 8.3M->50 · 54 transformers", 0.96, th["pink"]),
+            ("condorium", "79% vs 63% ChatEval · 0% order flip · 2,703 tok/dec", 0.91, th["purple"]),
+        ]
 
+    d.text((x0 + 18, by0), title, font=fonts["mono_b_13"], fill=acc)
 
-def draw_oscilloscope(d: ImageDraw.ImageDraw, th: dict, fonts: dict, global_t: float) -> None:
-    """Top-right live scrolling EWAT MMD² / anomaly telemetry oscilloscope."""
-    x0, y0, x1, y1 = 492, 48, W - 24, 134
-    d.rounded_rectangle([x0, y0, x1, y1], radius=8, fill=th["panel"], outline=th["border"])
-    d.text((x0 + 12, y0 + 8), "EWAT // KUBERNETES DRIFT & ANOMALY DETECTOR", font=fonts["mono_b_11"], fill=th["ink2"])
-    d.text((x1 - 12, y0 + 8), "1.4% false alarms · 0.80 Avg@1 (RKE2)", font=fonts["mono_r_10"], fill=th["green"], anchor="ra")
+    prog = min(1.0, local_t / 0.55)
+    for i, (repo, desc, ratio, col) in enumerate(items):
+        ry = by0 + 28 + i * 84
+        draw_hud_box(d, x0 + 18, ry, x1 - 18, ry + 74, fill=th["well"], outline=th["border"], ch=7)
+        d.rectangle([x0 + 18, ry + 10, x0 + 23, ry + 64], fill=col)
+        d.text((x0 + 34, ry + 9), repo, font=fonts["mono_b_16"], fill=th["ink"])
+        d.text((x0 + 34, ry + 32), desc, font=fonts["mono_r_13"], fill=th["ink2"])
+        # Big segmented RPG stat bar
+        bx, by = x0 + 34, ry + 54
+        n_seg = 38
+        filled = int(n_seg * ratio * prog)
+        for s in range(n_seg):
+            sx = bx + s * 14
+            d.rectangle([sx, by, sx + 10, by + 8], fill=col if s < filled else th["border"])
 
-    # Threshold dashed line
-    ty = y0 + 44
-    for dx in range(x0 + 12, x1 - 12, 10):
-        d.line([(dx, ty), (dx + 5, ty)], fill=th["border"], width=1)
-    d.text((x0 + 14, ty - 13), "alert threshold (p99.5)", font=fonts["mono_r_10"], fill=th["ink3"])
-
-    # Continuous scrolling waveform: calm baseline + benign deploy hump + sharp fault spike
+    # Live signal strip at bottom
+    oy0, oy1 = y1 - 58, y1 - 16
+    draw_hud_box(d, x0 + 18, oy0, x1 - 18, oy1, fill=th["well"], outline=th["border"], ch=5)
     pts = []
-    phase = global_t * 1.4
-    n_pts = 110
-    for i in range(n_pts):
-        u = i / (n_pts - 1)
-        px = x0 + 14 + u * (x1 - x0 - 28)
-        s = (u * 3.0 + phase) % 3.0
-        # Baseline noise
-        val = 0.08 * math.sin(s * 17.0) + 0.05 * math.cos(s * 29.0)
-        # Benign deploy drift hump around s=1.0 (below threshold or absorbed)
-        val += 0.34 * math.exp(-((s - 1.0) / 0.22) ** 2)
-        # Real fault spike around s=2.25
-        val += 0.82 * math.exp(-((s - 2.25) / 0.08) ** 2)
-        py = y1 - 14 - val * 44
+    for i in range(96):
+        u = i / 95.0
+        px = x0 + 28 + u * (x1 - x0 - 56)
+        s = (u * 3.0 + global_t * 1.4) % 3.0
+        val = 0.14 * math.sin(s * 16.0) + 0.72 * math.exp(-((s - 2.15) / 0.09) ** 2)
+        py = oy1 - 8 - val * 24
         pts.append((px, py, val))
-
     for i in range(len(pts) - 1):
         p1, p2 = pts[i], pts[i + 1]
-        v = max(p1[2], p2[2])
-        col = th["red"] if v > 0.62 else (th["amber"] if v > 0.30 else th["blue"])
+        col = th["pink"] if max(p1[2], p2[2]) > 0.55 else acc
         d.line([(p1[0], p1[1]), (p2[0], p2[1])], fill=col, width=2)
+    d.text((x0 + 28, oy0 + 4), "LIVE TELEMETRY // EWAT MMD2 DRIFT DETECTOR", font=fonts["mono_b_11"], fill=th["ink3"])
+    d.text((x1 - 28, oy0 + 4), "UPSTREAM: otel-rust · litellm", font=fonts["mono_r_11"], fill=th["ink3"], anchor="ra")
 
 
-def draw_specimen_silicon_bdd(d: ImageDraw.ImageDraw, th: dict, fonts: dict, t: float) -> None:
-    """Scene 1: sklearn2c IEEE-754 integer bit-compare + slacheck exact BDD repair."""
-    x0, y0, x1, y1 = 492, 148, W - 24, 390
-    d.rounded_rectangle([x0, y0, x1, y1], radius=8, fill=th["panel"], outline=th["border"])
-    d.text((x0 + 14, y0 + 10), "01 // DETERMINISTIC COMPILERS & FORMAL VERIFICATION", font=fonts["mono_b_11"], fill=th["blue"])
-
-    # Top half: sklearn2c IEEE-754 bit field
-    by = y0 + 36
-    d.rounded_rectangle([x0 + 14, by, x1 - 14, by + 90], radius=6, fill=th["well"], outline=th["border"])
-    d.text((x0 + 26, by + 8), "sklearn2c  ·  x <= threshold_f64  -->  int32_t IEEE-754 bit compare (0 FPU)", font=fonts["mono_b_11"], fill=th["ink"])
-
-    bits = "0 10000001 00100110011001100110011"
-    scan_col = int((t / SCENE_SEC) * 34)
-    bx = x0 + 26
-    for i, ch_b in enumerate(bits):
-        if ch_b == " ":
-            bx += 8
-            continue
-        if i == 0:
-            c = th["pink"]
-        elif i < 10:
-            c = th["amber"]
-        else:
-            c = th["blue"] if i <= scan_col else th["ink3"]
-        d.rounded_rectangle([bx, by + 32, bx + 16, by + 54], radius=3, fill=th["panel"], outline=c)
-        d.text((bx + 4, by + 36), ch_b, font=fonts["mono_b_11"], fill=c)
-        bx += 18
-
-    d.text((x0 + 26, by + 64), "0 / 283,523 mismatches vs predict()  ·  3.3 KB Flash / 32 B RAM (Cortex-M0+)  ·  PASS 5/5", font=fonts["mono_b_11"], fill=th["green"])
-
-    # Bottom half: slacheck exact BDD repair
-    sy = by + 102
-    repaired = t >= 1.7
-    d.rounded_rectangle([x0 + 14, sy, x1 - 14, y1 - 14], radius=6, fill=th["well"], outline=th["green"] if repaired else th["border"])
-    d.text((x0 + 26, sy + 10), "slacheck   ·  exact BDD availability verifier (ISSRE 2026 industry session)", font=fonts["mono_b_11"], fill=th["ink"])
-
-    # Compact inline DAG -> Verdict
-    nodes = [("frontend", x0 + 30), ("checkout", x0 + 146), ("payment", x0 + 262)]
-    for i, (nm, nx) in enumerate(nodes):
-        is_p = nm == "payment"
-        c = (th["green"] if repaired else th["red"]) if is_p else th["border"]
-        d.rounded_rectangle([nx, sy + 34, nx + 94, sy + 64], radius=5, fill=th["panel"], outline=c, width=2 if is_p else 1)
-        d.text((nx + 8, sy + 38), nm, font=fonts["mono_b_10"] if "mono_b_10" in fonts else fonts["mono_b_11"], fill=th["ink"])
-        pct = ("99.975%" if repaired else "99.95%") if is_p else "99.99%"
-        d.text((nx + 8, sy + 50), pct, font=fonts["mono_r_10"], fill=c if is_p else th["ink3"])
-        if i < 2:
-            d.line([(nx + 94, sy + 49), (nx + 116, sy + 49)], fill=th["ink3"], width=1)
-
-    vx = x0 + 378
-    vcol = th["green"] if repaired else th["red"]
-    vtxt = "FEASIBLE  99.940%" if repaired else "INFEASIBLE 99.915%"
-    d.rounded_rectangle([vx, sy + 34, x1 - 28, sy + 64], radius=5, fill=th["guard_bg"] if repaired else th["panel"], outline=vcol)
-    d.text((vx + 12, sy + 42), vtxt, font=fonts["mono_b_12"], fill=vcol)
-    d.text((x0 + 26, sy + 74), "108/108 infeasible graphs caught · 0 false positives · 141 ms on 200 services · OpenSLO export", font=fonts["mono_r_10"], fill=th["ink2"])
-
-
-def draw_specimen_clinical(d: ImageDraw.ImageDraw, th: dict, fonts: dict, t: float) -> None:
-    """Scene 2: medanonymize scan straightening + word-boxes + clinical guards."""
-    x0, y0, x1, y1 = 492, 148, W - 24, 390
-    d.rounded_rectangle([x0, y0, x1, y1], radius=8, fill=th["panel"], outline=th["border"])
-    d.text((x0 + 14, y0 + 10), "02 // OFFLINE CLINICAL NLP (HOSPICES CIVILS DE LYON)", font=fonts["mono_b_11"], fill=th["green"])
-
-    stage = 0 if t < 1.1 else (1 if t < 2.1 else 2)
-    d.rounded_rectangle([x0 + 14, y0 + 36, x1 - 14, y1 - 14], radius=6, fill=th["well"], outline=th["border"])
-
-    step_labels = [
-        "1/3  DESKEW & TESSERACT WORD-BOX LAYOUT (-3.8 deg -> 0.0 deg)",
-        "2/3  FRENCH RULES + SYNTHETIC CAMEMBERT TAGGER (63.6 ms CPU)",
-        "3/3  CLINICAL CONTEXT GUARDS + GDPR PSEUDONYMISATION (0 SOCKETS)",
-    ]
-    d.text((x0 + 26, y0 + 48), step_labels[stage], font=fonts["mono_b_11"], fill=[th["amber"], th["blue"], th["green"]][stage])
-
-    # Simulated clinical document rows
-    rows = [
-        ("Patient", "M. Jean DUPONT", "<PRENOM_1>  <NOM_1>", "tag"),
-        ("Identifiant", "IPP 08812345 · 12/04/1958", "<IPP>  ·  <DATE_NAISSANCE>", "tag"),
-        ("Diagnostic", "Maladie de Crohn · Cortivex 20 mg", "Maladie de Crohn · Cortivex 20 mg", "guard"),
-    ]
-    for idx, (k, raw, out, kind) in enumerate(rows):
-        ry = y0 + 74 + idx * 32
-        d.text((x0 + 26, ry + 3), f"{k:<12}:", font=fonts["mono_r_12"], fill=th["ink3"])
-        if stage == 0:
-            # Draw OCR bounding boxes around raw text
-            d.rounded_rectangle([x0 + 132, ry - 1, x0 + 430, ry + 21], radius=3, outline=th["amber"], width=1)
-            d.text((x0 + 140, ry + 3), raw, font=fonts["mono_r_12"], fill=th["ink"])
-        elif kind == "tag":
-            d.rounded_rectangle([x0 + 132, ry - 1, x0 + 410, ry + 21], radius=4, fill=th["tag_bg"], outline=th["blue"], width=1)
-            d.text((x0 + 140, ry + 3), out, font=fonts["mono_b_11"], fill=th["blue"])
-        else:
-            c = th["green"] if stage == 2 else th["ink2"]
-            d.rounded_rectangle([x0 + 132, ry - 1, x0 + 440, ry + 21], radius=4, fill=th["guard_bg"] if stage == 2 else th["panel"], outline=c, width=1)
-            d.text((x0 + 140, ry + 3), out, font=fonts["mono_b_11"], fill=c)
-            if stage == 2:
-                d.text((x0 + 454, ry + 3), "[GUARD PROTECTED]", font=fonts["mono_b_11"], fill=th["green"])
-
-    d.line([(x0 + 26, y0 + 178), (x1 - 26, y0 + 178)], fill=th["border"], width=1)
-    d.text((x0 + 26, y0 + 186), "AP-HP eds-pseudo held-out: rules+tagger 98.5% (63.6 ms) · rules 86.3% (3.1 ms) · Presidio 70.4%", font=fonts["mono_b_11"], fill=th["ink"])
-    d.text((x0 + 26, y0 + 205), "Used by clinical team · Windows offline installer · CNIL MR-004 / EDPB 05/2014 scope", font=fonts["mono_r_10"], fill=th["ink3"])
-
-
-def draw_specimen_arena(d: ImageDraw.ImageDraw, th: dict, fonts: dict, t: float) -> None:
-    """Scene 3: murmell mask + deezcovery funnel + condorium anti-sycophancy cap."""
-    x0, y0, x1, y1 = 492, 148, W - 24, 390
-    d.rounded_rectangle([x0, y0, x1, y1], radius=8, fill=th["panel"], outline=th["border"])
-    d.text((x0 + 14, y0 + 10), "03 // AI SECURITY, RANKING & LLM EVALUATION", font=fonts["mono_b_11"], fill=th["amber"])
-
-    # Left sub-card: murmell animated 8x8 mask
-    mx, my = x0 + 14, y0 + 36
-    d.rounded_rectangle([mx, my, mx + 212, y1 - 14], radius=6, fill=th["well"], outline=th["amber"])
-    d.text((mx + 12, my + 8), "murmell  ·  1st/44 EU AI", font=fonts["mono_b_11"], fill=th["amber"])
-    reveal = min(1.0, t / 2.0)
-    for gx in range(8):
-        for gy in range(8):
-            in_mask = (2 <= gx <= 5 and 2 <= gy <= 5) or (gx == 6 and 3 <= gy <= 4)
-            cx = mx + 26 + gx * 18
-            cy = my + 32 + gy * 13
-            if in_mask:
-                c = lerp_c(th["panel"], th["amber"], reveal)
-            else:
-                c = th["panel"]
-            d.rectangle([cx, cy, cx + 14, cy + 10], fill=c, outline=th["border"])
-    d.text((mx + 12, my + 144), "0.8328 hidden test (Task 1)", font=fonts["mono_b_10"] if "mono_b_10" in fonts else fonts["mono_b_11"], fill=th["ink"])
-    d.text((mx + 12, my + 162), "16 GPUs · JURECA + L40S", font=fonts["mono_r_10"], fill=th["ink3"])
-
-    # Right-top sub-card: deezcovery funnel
-    dx, dy = mx + 224, my
-    d.rounded_rectangle([dx, dy, x1 - 14, dy + 88], radius=6, fill=th["well"], outline=th["border"])
-    d.text((dx + 12, dy + 8), "deezcovery  ·  1st public leaderboard (0.213)", font=fonts["mono_b_11"], fill=th["pink"])
-    stages = [("8.3M", 1.0), ("1,000", 0.76), ("256", 0.50), ("50", 0.34)]
-    bx = dx + 14
-    for i, (lbl, ratio) in enumerate(stages):
-        bw = int(84 * ratio)
-        d.rounded_rectangle([bx, dy + 32, bx + bw, dy + 52], radius=4, fill=th["panel"], outline=th["pink"])
-        d.text((bx + 7, dy + 36), lbl, font=fonts["mono_b_10"], fill=th["ink"])
-        if i < len(stages) - 1:
-            ax0, ax1, ay = bx + bw + 3, bx + bw + 17, dy + 42
-            d.line([(ax0, ay), (ax1, ay)], fill=th["pink"], width=1)
-            d.polygon([(ax1, ay), (ax1 - 4, ay - 3), (ax1 - 4, ay + 3)], fill=th["pink"])
-        bx += bw + 20
-    d.text((dx + 12, dy + 64), "54 listwise transformers · refused +0.003 test-order leak", font=fonts["mono_r_10"], fill=th["ink2"])
-
-    # Right-bottom sub-card: condorium
-    cx, cy = dx, dy + 98
-    d.rounded_rectangle([cx, cy, x1 - 14, y1 - 14], radius=6, fill=th["well"], outline=th["purple"])
-    d.text((cx + 12, cy + 8), "condorium  ·  79% vs 63% ChatEval · 0% position flip", font=fonts["mono_b_11"], fill=th["purple"])
-    d.text((cx + 12, cy + 32), "R1 blind  -->  cap(median + 3)  -->  R2 disagreements", font=fonts["mono_r_11"], fill=th["ink"])
-    d.text((cx + 12, cy + 54), "2,703 tokens/decision · verified quotes · SQLite resume", font=fonts["mono_r_10"], fill=th["ink2"])
-
-
-def render_theme(mode: str, fonts: dict, save_previews: bool = False) -> Path:
+def render_theme(mode: str) -> None:
     th = THEMES[mode]
-    ASSETS.mkdir(parents=True, exist_ok=True)
+    fonts = load_fonts()
     out_gif = ASSETS / f"hero-{mode}.gif"
-    scene_fns = [draw_specimen_silicon_bdd, draw_specimen_clinical, draw_specimen_arena]
 
     with tempfile.TemporaryDirectory() as tmp:
-        tdir = Path(tmp)
+        tmp_dir = Path(tmp)
         for f in range(TOTAL_FRAMES):
             global_t = f / FPS
-            scene_idx = min(N_SCENES - 1, int(global_t / SCENE_SEC))
-            scene_t = global_t - scene_idx * SCENE_SEC
+            scene_idx = min(N_SCENES - 1, int(global_t // SCENE_SEC))
+            local_t = global_t - scene_idx * SCENE_SEC
 
             img = Image.new("RGB", (W, H), th["bg"])
             d = ImageDraw.Draw(img)
-            draw_registration_frame(d, th, fonts, global_t)
-            draw_3d_ascii_manifold(d, th, fonts, global_t, scene_idx)
-            draw_oscilloscope(d, th, fonts, global_t)
-            scene_fns[scene_idx](d, th, fonts, scene_t)
-            img.save(tdir / f"frame_{f:04d}.png")
+            draw_frame(d, th, fonts, global_t)
+            draw_left_character(d, th, fonts, global_t, scene_idx)
+            draw_right_loadout(d, th, fonts, global_t, scene_idx, local_t)
 
-            if save_previews and f in (42, 108, 168):
-                img.save(Path("/tmp") / f"hero_v2_{mode}_s{scene_idx + 1}.png")
+            img.save(tmp_dir / f"frame_{f:04d}.png")
+            if f in (28, 76, 124):
+                idx = {28: 1, 76: 2, 124: 3}[f]
+                img.save(f"/tmp/hero_cs_{mode}_{idx}.png")
 
-        palette = tdir / "palette.png"
+        palette = tmp_dir / "palette.png"
         subprocess.run(
             [
-                "ffmpeg", "-y", "-v", "error",
-                "-framerate", str(FPS),
-                "-i", str(tdir / "frame_%04d.png"),
+                "ffmpeg", "-y", "-framerate", str(FPS),
+                "-i", str(tmp_dir / "frame_%04d.png"),
                 "-vf", "palettegen=max_colors=128:stats_mode=diff",
                 str(palette),
             ],
-            check=True,
+            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
         subprocess.run(
             [
-                "ffmpeg", "-y", "-v", "error",
-                "-framerate", str(FPS),
-                "-i", str(tdir / "frame_%04d.png"),
+                "ffmpeg", "-y", "-framerate", str(FPS),
+                "-i", str(tmp_dir / "frame_%04d.png"),
                 "-i", str(palette),
-                "-lavfi", "paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle",
+                "-lavfi", "paletteuse=dither=bayer:bayer_scale=3",
                 str(out_gif),
             ],
-            check=True,
+            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
     print(f"wrote {out_gif} ({out_gif.stat().st_size / 1024:.1f} KB)")
-    return out_gif
+
+
+def main() -> None:
+    ASSETS.mkdir(parents=True, exist_ok=True)
+    for mode in ("dark", "light"):
+        render_theme(mode)
 
 
 if __name__ == "__main__":
-    fonts = load_fonts()
-    render_theme("dark", fonts, save_previews=True)
-    render_theme("light", fonts, save_previews=True)
+    main()

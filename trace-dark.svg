@@ -1,148 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" role="img" aria-label="Career timeline of Wassim Badraoui rendered as an OpenTelemetry trace: EPITA Engineering Degree in AI and ML 2021 to 2026, McKay Brothers 6 months, Ministere des Armees 11 months, Devoteam Research 6 months, Hospices Civils de Lyon since July 2026.">
-<rect x="1" y="1" width="1198" height="294" rx="10" fill="#0c0d0f" stroke="#282c34"/>
-<line x1="36" y1="1" x2="36" y2="7" stroke="#383e4a"/>
-<line x1="36" y1="294" x2="36" y2="288" stroke="#383e4a"/>
-<line x1="56" y1="1" x2="56" y2="4" stroke="#383e4a"/>
-<line x1="56" y1="294" x2="56" y2="291" stroke="#383e4a"/>
-<line x1="76" y1="1" x2="76" y2="4" stroke="#383e4a"/>
-<line x1="76" y1="294" x2="76" y2="291" stroke="#383e4a"/>
-<line x1="96" y1="1" x2="96" y2="4" stroke="#383e4a"/>
-<line x1="96" y1="294" x2="96" y2="291" stroke="#383e4a"/>
-<line x1="116" y1="1" x2="116" y2="4" stroke="#383e4a"/>
-<line x1="116" y1="294" x2="116" y2="291" stroke="#383e4a"/>
-<line x1="136" y1="1" x2="136" y2="7" stroke="#383e4a"/>
-<line x1="136" y1="294" x2="136" y2="288" stroke="#383e4a"/>
-<line x1="156" y1="1" x2="156" y2="4" stroke="#383e4a"/>
-<line x1="156" y1="294" x2="156" y2="291" stroke="#383e4a"/>
-<line x1="176" y1="1" x2="176" y2="4" stroke="#383e4a"/>
-<line x1="176" y1="294" x2="176" y2="291" stroke="#383e4a"/>
-<line x1="196" y1="1" x2="196" y2="4" stroke="#383e4a"/>
-<line x1="196" y1="294" x2="196" y2="291" stroke="#383e4a"/>
-<line x1="216" y1="1" x2="216" y2="4" stroke="#383e4a"/>
-<line x1="216" y1="294" x2="216" y2="291" stroke="#383e4a"/>
-<line x1="236" y1="1" x2="236" y2="7" stroke="#383e4a"/>
-<line x1="236" y1="294" x2="236" y2="288" stroke="#383e4a"/>
-<line x1="256" y1="1" x2="256" y2="4" stroke="#383e4a"/>
-<line x1="256" y1="294" x2="256" y2="291" stroke="#383e4a"/>
-<line x1="276" y1="1" x2="276" y2="4" stroke="#383e4a"/>
-<line x1="276" y1="294" x2="276" y2="291" stroke="#383e4a"/>
-<line x1="296" y1="1" x2="296" y2="4" stroke="#383e4a"/>
-<line x1="296" y1="294" x2="296" y2="291" stroke="#383e4a"/>
-<line x1="316" y1="1" x2="316" y2="4" stroke="#383e4a"/>
-<line x1="316" y1="294" x2="316" y2="291" stroke="#383e4a"/>
-<line x1="336" y1="1" x2="336" y2="7" stroke="#383e4a"/>
-<line x1="336" y1="294" x2="336" y2="288" stroke="#383e4a"/>
-<line x1="356" y1="1" x2="356" y2="4" stroke="#383e4a"/>
-<line x1="356" y1="294" x2="356" y2="291" stroke="#383e4a"/>
-<line x1="376" y1="1" x2="376" y2="4" stroke="#383e4a"/>
-<line x1="376" y1="294" x2="376" y2="291" stroke="#383e4a"/>
-<line x1="396" y1="1" x2="396" y2="4" stroke="#383e4a"/>
-<line x1="396" y1="294" x2="396" y2="291" stroke="#383e4a"/>
-<line x1="416" y1="1" x2="416" y2="4" stroke="#383e4a"/>
-<line x1="416" y1="294" x2="416" y2="291" stroke="#383e4a"/>
-<line x1="436" y1="1" x2="436" y2="7" stroke="#383e4a"/>
-<line x1="436" y1="294" x2="436" y2="288" stroke="#383e4a"/>
-<line x1="456" y1="1" x2="456" y2="4" stroke="#383e4a"/>
-<line x1="456" y1="294" x2="456" y2="291" stroke="#383e4a"/>
-<line x1="476" y1="1" x2="476" y2="4" stroke="#383e4a"/>
-<line x1="476" y1="294" x2="476" y2="291" stroke="#383e4a"/>
-<line x1="496" y1="1" x2="496" y2="4" stroke="#383e4a"/>
-<line x1="496" y1="294" x2="496" y2="291" stroke="#383e4a"/>
-<line x1="516" y1="1" x2="516" y2="4" stroke="#383e4a"/>
-<line x1="516" y1="294" x2="516" y2="291" stroke="#383e4a"/>
-<line x1="536" y1="1" x2="536" y2="7" stroke="#383e4a"/>
-<line x1="536" y1="294" x2="536" y2="288" stroke="#383e4a"/>
-<line x1="556" y1="1" x2="556" y2="4" stroke="#383e4a"/>
-<line x1="556" y1="294" x2="556" y2="291" stroke="#383e4a"/>
-<line x1="576" y1="1" x2="576" y2="4" stroke="#383e4a"/>
-<line x1="576" y1="294" x2="576" y2="291" stroke="#383e4a"/>
-<line x1="596" y1="1" x2="596" y2="4" stroke="#383e4a"/>
-<line x1="596" y1="294" x2="596" y2="291" stroke="#383e4a"/>
-<line x1="616" y1="1" x2="616" y2="4" stroke="#383e4a"/>
-<line x1="616" y1="294" x2="616" y2="291" stroke="#383e4a"/>
-<line x1="636" y1="1" x2="636" y2="7" stroke="#383e4a"/>
-<line x1="636" y1="294" x2="636" y2="288" stroke="#383e4a"/>
-<line x1="656" y1="1" x2="656" y2="4" stroke="#383e4a"/>
-<line x1="656" y1="294" x2="656" y2="291" stroke="#383e4a"/>
-<line x1="676" y1="1" x2="676" y2="4" stroke="#383e4a"/>
-<line x1="676" y1="294" x2="676" y2="291" stroke="#383e4a"/>
-<line x1="696" y1="1" x2="696" y2="4" stroke="#383e4a"/>
-<line x1="696" y1="294" x2="696" y2="291" stroke="#383e4a"/>
-<line x1="716" y1="1" x2="716" y2="4" stroke="#383e4a"/>
-<line x1="716" y1="294" x2="716" y2="291" stroke="#383e4a"/>
-<line x1="736" y1="1" x2="736" y2="7" stroke="#383e4a"/>
-<line x1="736" y1="294" x2="736" y2="288" stroke="#383e4a"/>
-<line x1="756" y1="1" x2="756" y2="4" stroke="#383e4a"/>
-<line x1="756" y1="294" x2="756" y2="291" stroke="#383e4a"/>
-<line x1="776" y1="1" x2="776" y2="4" stroke="#383e4a"/>
-<line x1="776" y1="294" x2="776" y2="291" stroke="#383e4a"/>
-<line x1="796" y1="1" x2="796" y2="4" stroke="#383e4a"/>
-<line x1="796" y1="294" x2="796" y2="291" stroke="#383e4a"/>
-<line x1="816" y1="1" x2="816" y2="4" stroke="#383e4a"/>
-<line x1="816" y1="294" x2="816" y2="291" stroke="#383e4a"/>
-<line x1="836" y1="1" x2="836" y2="7" stroke="#383e4a"/>
-<line x1="836" y1="294" x2="836" y2="288" stroke="#383e4a"/>
-<line x1="856" y1="1" x2="856" y2="4" stroke="#383e4a"/>
-<line x1="856" y1="294" x2="856" y2="291" stroke="#383e4a"/>
-<line x1="876" y1="1" x2="876" y2="4" stroke="#383e4a"/>
-<line x1="876" y1="294" x2="876" y2="291" stroke="#383e4a"/>
-<line x1="896" y1="1" x2="896" y2="4" stroke="#383e4a"/>
-<line x1="896" y1="294" x2="896" y2="291" stroke="#383e4a"/>
-<line x1="916" y1="1" x2="916" y2="4" stroke="#383e4a"/>
-<line x1="916" y1="294" x2="916" y2="291" stroke="#383e4a"/>
-<line x1="936" y1="1" x2="936" y2="7" stroke="#383e4a"/>
-<line x1="936" y1="294" x2="936" y2="288" stroke="#383e4a"/>
-<line x1="956" y1="1" x2="956" y2="4" stroke="#383e4a"/>
-<line x1="956" y1="294" x2="956" y2="291" stroke="#383e4a"/>
-<line x1="976" y1="1" x2="976" y2="4" stroke="#383e4a"/>
-<line x1="976" y1="294" x2="976" y2="291" stroke="#383e4a"/>
-<line x1="996" y1="1" x2="996" y2="4" stroke="#383e4a"/>
-<line x1="996" y1="294" x2="996" y2="291" stroke="#383e4a"/>
-<line x1="1016" y1="1" x2="1016" y2="4" stroke="#383e4a"/>
-<line x1="1016" y1="294" x2="1016" y2="291" stroke="#383e4a"/>
-<line x1="1036" y1="1" x2="1036" y2="7" stroke="#383e4a"/>
-<line x1="1036" y1="294" x2="1036" y2="288" stroke="#383e4a"/>
-<line x1="1056" y1="1" x2="1056" y2="4" stroke="#383e4a"/>
-<line x1="1056" y1="294" x2="1056" y2="291" stroke="#383e4a"/>
-<line x1="1076" y1="1" x2="1076" y2="4" stroke="#383e4a"/>
-<line x1="1076" y1="294" x2="1076" y2="291" stroke="#383e4a"/>
-<line x1="1096" y1="1" x2="1096" y2="4" stroke="#383e4a"/>
-<line x1="1096" y1="294" x2="1096" y2="291" stroke="#383e4a"/>
-<line x1="1116" y1="1" x2="1116" y2="4" stroke="#383e4a"/>
-<line x1="1116" y1="294" x2="1116" y2="291" stroke="#383e4a"/>
-<line x1="1136" y1="1" x2="1136" y2="7" stroke="#383e4a"/>
-<line x1="1136" y1="294" x2="1136" y2="288" stroke="#383e4a"/>
-<line x1="1156" y1="1" x2="1156" y2="4" stroke="#383e4a"/>
-<line x1="1156" y1="294" x2="1156" y2="291" stroke="#383e4a"/>
-<g stroke="#6c7484" stroke-width="1"><line x1="10" y1="14" x2="18" y2="14"/><line x1="14" y1="10" x2="14" y2="18"/><line x1="1181" y1="14" x2="1189" y2="14"/><line x1="1185" y1="10" x2="1185" y2="18"/><line x1="10" y1="281" x2="18" y2="281"/><line x1="14" y1="277" x2="14" y2="285"/><line x1="1181" y1="281" x2="1189" y2="281"/><line x1="1185" y1="277" x2="1185" y2="285"/></g>
-<text x="28" y="25" font-size="11" font-weight="600" fill="#a2aab8">CAREER TIMELINE // OPENTELEMETRY TRACE</text>
-<text x="1172" y="25" font-size="11" fill="#6c7484" text-anchor="end">$ otel trace --service wassim-badraoui --window 2021..2026</text>
-<line x1="20" y1="36" x2="1180" y2="36" stroke="#282c34" stroke-width="1"/>
-<line x1="373.1" y1="54" x2="373.1" y2="216" stroke="#282c34" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="373.1" y="232" font-size="10.5" fill="#6c7484" text-anchor="middle">2022</text>
-<line x1="503.8" y1="54" x2="503.8" y2="216" stroke="#282c34" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="503.8" y="232" font-size="10.5" fill="#6c7484" text-anchor="middle">2023</text>
-<line x1="634.5" y1="54" x2="634.5" y2="216" stroke="#282c34" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="634.5" y="232" font-size="10.5" fill="#6c7484" text-anchor="middle">2024</text>
-<line x1="765.2" y1="54" x2="765.2" y2="216" stroke="#282c34" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="765.2" y="232" font-size="10.5" fill="#6c7484" text-anchor="middle">2025</text>
-<line x1="895.9" y1="54" x2="895.9" y2="216" stroke="#282c34" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="895.9" y="232" font-size="10.5" fill="#6c7484" text-anchor="middle">2026</text>
-<text x="28" y="82" font-size="12.5" fill="#f4f5f7">EPITA · Ingénieur AI &amp; ML</text>
-<rect x="329.6" y="69.0" width="631.6" height="13" rx="3.5" fill="#343842"/>
-<text x="28" y="112" font-size="12.5" fill="#f4f5f7">McKay Brothers · Rust, HFT</text>
-<rect x="721.7" y="99.0" width="65.3" height="13" rx="3.5" fill="#4d9cff"/>
-<text x="799.0" y="112" font-size="11" fill="#a2aab8">6 mo · 50x sim</text>
-<text x="28" y="142" font-size="12.5" fill="#f4f5f7">Ministère des Armées · RAG</text>
-<rect x="776.0" y="129.0" width="119.8" height="13" rx="3.5" fill="#2dd48c"/>
-<text x="907.9" y="142" font-size="11" fill="#a2aab8">11 mo · QLoRA</text>
-<text x="28" y="172" font-size="12.5" fill="#f4f5f7">Devoteam Research · K8s AIOps</text>
-<rect x="906.7" y="159.0" width="65.3" height="13" rx="3.5" fill="#f06c9b"/>
-<text x="984.0" y="172" font-size="11" fill="#a2aab8">6 mo · RKE2</text>
-<text x="28" y="202" font-size="12.5" fill="#f4f5f7">Hospices Civils de Lyon · AI</text>
-<rect x="961.2" y="189.0" width="54.5" height="13" rx="3.5" fill="#f5b234"/>
-<text x="1027.7" y="202" font-size="11" fill="#a2aab8">since Jul 2026</text>
-<line x1="20" y1="242" x2="1180" y2="242" stroke="#282c34" stroke-width="1"/>
-<text x="28" y="260" font-size="11.5" font-weight="600" fill="#f4f5f7">THREE CONSECUTIVE PODIUMS (NOV 2026) <tspan fill="#6c7484" font-weight="400">·</tspan> <tspan font-weight="400">1st/44 European AI Championship</tspan> <tspan fill="#6c7484" font-weight="400">·</tspan> <tspan font-weight="400">1st public leaderboard Deezer x Unaite</tspan> <tspan fill="#6c7484" font-weight="400">·</tspan> <tspan font-weight="400">2nd H Company</tspan></text>
-<text x="28" y="278" font-size="10.5" fill="#6c7484">paris · available immediately for a full-time ai / ml engineering role</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" role="img" aria-label="Career splits of Wassim Badraoui rendered as an OpenTelemetry trace: EPITA 2021 to 2026, McKay Brothers 6 months, Ministere des Armees 11 months, Devoteam Research 6 months, Hospices Civils de Lyon since July 2026.">
+<polygon points="16,2 944,2 958,16 958,300 944,314 16,314 2,300 2,16" fill="#0f131c" stroke="#2a3448" stroke-width="1.5"/>
+<polyline points="18,2 2,18 2,32" fill="none" stroke="#38c4ff" stroke-width="2"/>
+<polyline points="942,314 958,298 958,284" fill="none" stroke="#38c4ff" stroke-width="2"/>
+<rect x="24" y="15" width="7" height="16" fill="#38c4ff"/>
+<text x="38" y="28" font-size="13" font-weight="700" fill="#38c4ff">CAREER SPLITS // OPENTELEMETRY TRACE</text>
+<text x="936" y="28" font-size="12" fill="#728098" text-anchor="end">$ otel trace --service wassim-badraoui 2021..2026</text>
+<line x1="20" y1="42" x2="940" y2="42" stroke="#2a3448" stroke-width="1"/>
+<line x1="340.6" y1="56" x2="340.6" y2="230" stroke="#2a3448" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="340.6" y="248" font-size="12" fill="#728098" text-anchor="middle">2022</text>
+<line x1="433.4" y1="56" x2="433.4" y2="230" stroke="#2a3448" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="433.4" y="248" font-size="12" fill="#728098" text-anchor="middle">2023</text>
+<line x1="526.2" y1="56" x2="526.2" y2="230" stroke="#2a3448" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="526.2" y="248" font-size="12" fill="#728098" text-anchor="middle">2024</text>
+<line x1="619.0" y1="56" x2="619.0" y2="230" stroke="#2a3448" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="619.0" y="248" font-size="12" fill="#728098" text-anchor="middle">2025</text>
+<line x1="711.8" y1="56" x2="711.8" y2="230" stroke="#2a3448" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="711.8" y="248" font-size="12" fill="#728098" text-anchor="middle">2026</text>
+<text x="24" y="87" font-size="13.5" fill="#f4f7fc">EPITA · Ingénieur AI &amp; ML</text>
+<rect x="309.7" y="72.0" width="448.5" height="15" rx="2" fill="#344056"/>
+<text x="24" y="119" font-size="13.5" fill="#f4f7fc">McKay Brothers · Rust, HFT</text>
+<rect x="588.1" y="104.0" width="46.4" height="15" rx="2" fill="#38c4ff"/>
+<text x="646.5" y="119" font-size="12.5" font-weight="600" fill="#acb8cc">6 mo · 50x sim</text>
+<text x="24" y="151" font-size="13.5" fill="#f4f7fc">Ministère des Armées · RAG</text>
+<rect x="626.7" y="136.0" width="85.1" height="15" rx="2" fill="#28e68e"/>
+<text x="723.8" y="151" font-size="12.5" font-weight="600" fill="#acb8cc">11 mo · QLoRA</text>
+<text x="24" y="183" font-size="13.5" fill="#f4f7fc">Devoteam Research · K8s AIOps</text>
+<rect x="719.5" y="168.0" width="46.4" height="15" rx="2" fill="#f46098"/>
+<text x="777.9" y="183" font-size="12.5" font-weight="600" fill="#acb8cc">6 mo · RKE2</text>
+<text x="24" y="215" font-size="13.5" fill="#f4f7fc">Hospices Civils de Lyon · AI</text>
+<rect x="758.2" y="200.0" width="38.7" height="15" rx="2" fill="#f8ba30"/>
+<text x="808.9" y="215" font-size="12.5" font-weight="600" fill="#acb8cc">since Jul 2026</text>
+<line x1="20" y1="260" x2="940" y2="260" stroke="#2a3448" stroke-width="1"/>
+<text x="24" y="278" font-size="12.5" font-weight="700" fill="#f4f7fc">NOV 2026 STREAK <tspan fill="#728098" font-weight="400">·</tspan> <tspan font-weight="400">1st/44 EU AI Champ</tspan> <tspan fill="#728098" font-weight="400">·</tspan> <tspan font-weight="400">1st public LB Deezer x Unaite</tspan> <tspan fill="#728098" font-weight="400">·</tspan> <tspan font-weight="400">2nd H Company</tspan></text>
+<text x="24" y="298" font-size="11.5" fill="#728098">paris · available immediately for a full-time ai / ml engineering role</text>
 </svg>

@@ -1,66 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210" role="img" aria-label="sklearn2c: 0 / 283,523 mismatches vs predict()">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="230" viewBox="0 0 500 230" role="img" aria-label="sklearn2c: 0 / 283,523 mismatches vs predict()">
   <style>
-    .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-    .sans { font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
-    .fig  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.06em; }
-    .repo { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 18px; font-weight: 700; }
-    .met  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12.5px; font-weight: 700; }
-    .sub  { font-family: 'IBM Plex Sans', -apple-system, sans-serif; font-size: 11px; }
-    .mech { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; }
-    .lim  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; }
-    .mxs  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; font-weight: 600; }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.62; } }
-    @keyframes scan { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(48px); } }
+    .slot  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; }
+    .repo  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 22px; font-weight: 700; }
+    .met   { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14.5px; font-weight: 700; }
+    .sub   { font-family: 'IBM Plex Sans', -apple-system, sans-serif; font-size: 13px; }
+    .build { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; }
+    .lim   { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; }
+    .badge { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 700; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.65; } }
     .pulse { animation: pulse 3.2s ease-in-out infinite; }
-    .scan  { animation: scan 4.0s ease-in-out infinite; }
-    @media (prefers-reduced-motion: reduce) {
-      .pulse, .scan { animation: none; }
-    }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
   </style>
 
-  <rect x="1" y="1" width="538" height="208" rx="10" fill="#0c0d0f" stroke="#282c34"/>
-  <rect x="1" y="1" width="4" height="208" rx="2" fill="#4d9cff"/>
+  <!-- Chamfered HUD frame -->
+  <polygon points="14,2 486,2 498,14 498,216 486,228 14,228 2,216 2,14" fill="#0f131c" stroke="#2a3448" stroke-width="1.5"/>
+  <rect x="2" y="16" width="5" height="198" fill="#38c4ff"/>
 
-  <!-- Corner crosshairs -->
-  <g stroke="#383e4a" stroke-width="1">
-    <line x1="12" y1="12" x2="18" y2="12"/><line x1="15" y1="9" x2="15" y2="15"/>
-    <line x1="522" y1="12" x2="528" y2="12"/><line x1="525" y1="9" x2="525" y2="15"/>
-    <line x1="12" y1="198" x2="18" y2="198"/><line x1="15" y1="195" x2="15" y2="201"/>
-    <line x1="522" y1="198" x2="528" y2="198"/><line x1="525" y1="195" x2="525" y2="201"/>
-  </g>
+  <!-- Corner neon accents -->
+  <polyline points="14,2 2,14 2,26" fill="none" stroke="#38c4ff" stroke-width="2"/>
+  <polyline points="486,228 498,216 498,204" fill="none" stroke="#38c4ff" stroke-width="2"/>
 
   <!-- Header strip -->
-  <text x="26" y="25" class="fig" fill="#6c7484">03 // EMBEDDED COMPILER</text>
-  <text x="514" y="25" class="fig" fill="#6c7484" text-anchor="end">C99 · PYTHON</text>
-  <line x1="20" y1="34" x2="520" y2="34" stroke="#282c34"/>
+  <text x="24" y="26" class="slot" fill="#728098">MODULE 03 // EMBEDDED COMPILER</text>
+  <text x="476" y="26" class="slot" fill="#728098" text-anchor="end">C99 · PYTHON</text>
+  <line x1="20" y1="36" x2="480" y2="36" stroke="#2a3448"/>
 
-  <!-- Left technical column -->
-  <text x="26" y="64" class="repo" fill="#f4f5f7">sklearn2c</text>
-  <text x="26" y="88" class="met" fill="#4d9cff">0 / 283,523 mismatches vs predict()</text>
-  <text x="26" y="106" class="sub" fill="#a2aab8">3.3 KB Flash · 32 B RAM · zero malloc / zero FPU</text>
+  <!-- Repo title + status badge -->
+  <text x="24" y="68" class="repo" fill="#f4f7fc">sklearn2c</text>
+  <polygon points="383,47 473,47 478,52 478,68 473,73 383,73 378,68 378,52" fill="#102638" stroke="#38c4ff" stroke-width="1.2" class="pulse"/>
+  <text x="428" y="64" class="badge" fill="#38c4ff" text-anchor="middle">0 MISMATCH</text>
 
-  <line x1="26" y1="120" x2="346" y2="120" stroke="#282c34" stroke-dasharray="3 3"/>
-  <text x="26" y="138" class="mech" fill="#f4f5f7">Bit-exact IEEE-754 int32 compares · Cortex-M0+</text>
-  <text x="26" y="156" class="lim" fill="#6c7484">Limit: float64 splits cast to float32 on 1-ULP ties</text>
+  <!-- Primary verified metric -->
+  <text x="24" y="96" class="met" fill="#38c4ff">0 / 283,523 mismatches vs predict()</text>
+  <text x="24" y="116" class="sub" fill="#acb8cc">3.3 KB Flash · 32 B RAM · zero malloc / zero FPU</text>
 
-  <!-- Bottom link cue -->
-  <line x1="20" y1="180" x2="520" y2="180" stroke="#282c34"/>
-  <text x="26" y="198" class="fig" fill="#a2aab8">OPEN REPOSITORY -&gt; github.com/Wassbdr/sklearn2c</text>
+  <line x1="24" y1="128" x2="476" y2="128" stroke="#2a3448" stroke-dasharray="4 4"/>
 
-  <!-- Right miniature schematic -->
-  
-  <g transform="translate(362, 46)">
-    <rect x="0" y="0" width="154" height="114" rx="6" fill="#0e0f13" stroke="#282c34"/>
-    <text x="10" y="16" class="mxs" fill="#6c7484">IEEE-754 INT32 CMP</text>
-    <rect x="10" y="26" width="16" height="20" rx="3" fill="#2e1622" stroke="#f06c9b"/>
-    <text x="15" y="39" class="mxs" fill="#f06c9b">S</text>
-    <rect x="30" y="26" width="42" height="20" rx="3" fill="#2e220d" stroke="#f5b234"/>
-    <text x="36" y="39" class="mxs" fill="#f5b234">EXP 8</text>
-    <rect x="76" y="26" width="68" height="20" rx="3" fill="#14243b" stroke="#4d9cff"/>
-    <text x="84" y="39" class="mxs" fill="#4d9cff">MANT 23</text>
-    <rect x="10" y="56" width="134" height="22" rx="4" fill="#121418" stroke="#4d9cff" class="pulse"/>
-    <text x="17" y="70" class="mxs" fill="#f4f5f7">ARM Cortex-M0+ (0 FPU)</text>
-    <text x="10" y="95" class="mxs" fill="#2dd48c">3.3 KB Flash · 32 B RAM</text>
-    <text x="10" y="107" class="mxs" fill="#6c7484">--selftest PASS 5/5</text>
-  </g>
+  <!-- Mechanism + Honest Limit -->
+  <text x="24" y="147" class="build" fill="#f4f7fc">Bit-exact IEEE-754 int32 compares · Cortex-M0+</text>
+  <text x="24" y="165" class="lim" fill="#728098">Limit: float64 splits cast to float32 on 1-ULP ties</text>
+
+  <!-- RPG segmented stat bar -->
+  <rect x="24" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="35" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="46" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="57" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="68" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="79" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="90" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="101" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="112" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="123" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="134" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="145" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="156" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="167" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="178" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="189" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="200" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="211" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="222" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="233" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="244" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="255" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="266" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="277" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="288" y="174" width="8" height="7" rx="1" fill="#38c4ff"/>
+  <rect x="299" y="174" width="8" height="7" rx="1" fill="#2a3448"/>
+
+  <!-- Bottom action cue -->
+  <line x1="20" y1="196" x2="480" y2="196" stroke="#2a3448"/>
+  <text x="24" y="217" class="slot" fill="#acb8cc">&gt; OPEN REPO // github.com/Wassbdr/sklearn2c</text>
 </svg>
