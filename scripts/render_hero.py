@@ -264,7 +264,7 @@ def draw_right_loadout(d: ImageDraw.ImageDraw, th: dict, fonts: dict, global_t: 
         items = [
             ("medanonymize", "98.5% recall AP-HP eds-pseudo · 63.6 ms CPU · 0 sockets", 0.98, th["green"]),
             ("ewat", "1.4% false alarms · 0.80 Avg@1 on 9-node RKE2", 0.90, th["cyan"]),
-            ("memento", "Offline voice-to-knowledge · Tauri/Rust + Whisper", 0.84, th["purple"]),
+            ("memento", "Voice-first Alzheimer assistant · Whisper + Neo4j + TTS", 0.84, th["purple"]),
         ]
     else:
         title = "BUILD 03 // AI SECURITY, RANKING & LLM EVALUATION"

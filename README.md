@@ -110,8 +110,8 @@
 | ewat               | Kubernetes AIOps (Devoteam Research) · 1.4% false alarms, 0.80 Avg@1         |
 |                    | Online MMD2 drift gate + STA ranker on 9-node RKE2 with 400+ workloads       |
 +--------------------+------------------------------------------------------------------------------+
-| memento            | Offline voice-to-knowledge desktop app (Tauri / Rust / Whisper / Ollama)     |
-|                    | Sub-2 s audio capture -> local transcription -> semantic search              |
+| memento            | Voice-first memory assistant for Alzheimer patients (no screen, no buttons)  |
+|                    | Whisper + VAD -> LlamaIndex -> ChromaDB/Neo4j -> Ministral 3 8B -> Qwen3-TTS |
 +--------------------+------------------------------------------------------------------------------+
 | gpu / benchmarks   | C++/CUDA CNN inference (~4x speedup vs PyTorch FP32, shared-mem tiled conv)  |
 |                    | PINKCC medical imaging challenge: 7th / 42 teams                             |
