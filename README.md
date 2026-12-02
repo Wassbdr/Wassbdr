@@ -59,11 +59,11 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Wassbdr/murmell">
+      <a href="https://github.com/Wassbdr/marktrace">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-05-murmell-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-05-murmell-light.svg" />
-          <img src="assets/card-05-murmell-dark.svg" width="100%" alt="murmell: 1st/44 European AI Championship 2026 Task 1, 0.8328 hidden test, 16 GPUs" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-05-marktrace-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-05-marktrace-light.svg" />
+          <img src="assets/card-05-marktrace-dark.svg" width="100%" alt="marktrace: 1st/44 European AI Championship 2026 Task 1, 0.8328 hidden test, 16 GPUs" />
         </picture>
       </a>
     </td>

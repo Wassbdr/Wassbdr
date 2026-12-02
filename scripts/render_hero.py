@@ -270,7 +270,7 @@ def draw_right_loadout(d: ImageDraw.ImageDraw, th: dict, fonts: dict, global_t: 
         title = "BUILD 03 // AI SECURITY, RANKING & LLM EVALUATION"
         acc = th["gold"]
         items = [
-            ("murmell", "1st / 44 European AI Champ · 0.8328 hidden · 16 GPUs", 0.99, th["gold"]),
+            ("marktrace", "1st / 44 European AI Champ · 0.8328 hidden · 16 GPUs", 0.99, th["gold"]),
             ("deezcovery", "1st public LB (0.213) · 8.3M->50 · 54 transformers", 0.96, th["pink"]),
             ("condorium", "79% vs 63% ChatEval · 0% order flip · 2,703 tok/dec", 0.91, th["purple"]),
         ]

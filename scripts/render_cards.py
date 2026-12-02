@@ -127,9 +127,9 @@ CARDS = [
         "badge": "125x SPEED",
     },
     {
-        "file": "card-05-murmell",
+        "file": "card-05-marktrace",
         "slot": "MODULE 05 // AI SECURITY",
-        "repo": "murmell",
+        "repo": "marktrace",
         "lang": "PYTORCH · HPC",
         "accent": "gold",
         "ratio": 0.99,

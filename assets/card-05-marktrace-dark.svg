@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="230" viewBox="0 0 500 230" role="img" aria-label="murmell: 1st / 44 · 0.8328 hidden test">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="230" viewBox="0 0 500 230" role="img" aria-label="marktrace: 1st / 44 · 0.8328 hidden test">
   <style>
     .slot  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; }
     .repo  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 22px; font-weight: 700; }
@@ -26,7 +26,7 @@
   <line x1="20" y1="36" x2="480" y2="36" stroke="#2a3448"/>
 
   <!-- Repo title + status badge -->
-  <text x="24" y="68" class="repo" fill="#f4f7fc">murmell</text>
+  <text x="24" y="68" class="repo" fill="#f4f7fc">marktrace</text>
   <polygon points="383,47 473,47 478,52 478,68 473,73 383,73 378,68 378,52" fill="#2e230e" stroke="#f8ba30" stroke-width="1.2" class="pulse"/>
   <text x="428" y="64" class="badge" fill="#f8ba30" text-anchor="middle">1ST / 44</text>
 
@@ -70,5 +70,5 @@
 
   <!-- Bottom action cue -->
   <line x1="20" y1="196" x2="480" y2="196" stroke="#2a3448"/>
-  <text x="24" y="217" class="slot" fill="#acb8cc">&gt; OPEN REPO // github.com/Wassbdr/murmell</text>
+  <text x="24" y="217" class="slot" fill="#acb8cc">&gt; OPEN REPO // github.com/Wassbdr/marktrace</text>
 </svg>
