@@ -48,11 +48,11 @@
       </a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Wassbdr/matrix_simple">
+      <a href="https://github.com/Wassbdr/starca">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-04-matrix_simple-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-04-matrix_simple-light.svg" />
-          <img src="assets/card-04-matrix_simple-dark.svg" width="100%" alt="matrix_simple: 3.47 ms on 512x512 GEMM, 77.4 GFLOP/s, 125x over naive C, AVX2 FMA + cache blocking" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-04-starca-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-04-starca-light.svg" />
+          <img src="assets/card-04-starca-dark.svg" width="100%" alt="starca: 0.80 Avg@1 on 14-service RKE2 cluster, STA GNN root-cause ranking with Kubernetes MLOps" />
         </picture>
       </a>
     </td>

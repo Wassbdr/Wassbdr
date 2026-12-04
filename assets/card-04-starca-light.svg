@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="230" viewBox="0 0 500 230" role="img" aria-label="matrix_simple: 3.47 ms 512x512 GEMM (77.4 GFLOP/s)">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="230" viewBox="0 0 500 230" role="img" aria-label="starca: 0.80 Avg@1 RKE2 · 0.939 AC@1 RCAEval">
   <style>
     .slot  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; }
     .repo  { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 22px; font-weight: 700; }
@@ -21,24 +21,24 @@
   <polyline points="486,228 498,216 498,204" fill="none" stroke="#c42a66" stroke-width="2"/>
 
   <!-- Header strip -->
-  <text x="24" y="26" class="slot" fill="#606c7e">MODULE 04 // SYSTEMS &amp; HPC</text>
-  <text x="476" y="26" class="slot" fill="#606c7e" text-anchor="end">C99 · AVX2</text>
+  <text x="24" y="26" class="slot" fill="#606c7e">MODULE 04 // KUBERNETES AIOPS &amp; RCA</text>
+  <text x="476" y="26" class="slot" fill="#606c7e" text-anchor="end">PYTORCH · K8S</text>
   <line x1="20" y1="36" x2="480" y2="36" stroke="#c4ccda"/>
 
   <!-- Repo title + status badge -->
-  <text x="24" y="68" class="repo" fill="#0e121a">matrix_simple</text>
+  <text x="24" y="68" class="repo" fill="#0e121a">starca</text>
   <polygon points="383,47 473,47 478,52 478,68 473,73 383,73 378,68 378,52" fill="#fce2ec" stroke="#c42a66" stroke-width="1.2" class="pulse"/>
-  <text x="428" y="64" class="badge" fill="#c42a66" text-anchor="middle">125x SPEED</text>
+  <text x="428" y="64" class="badge" fill="#c42a66" text-anchor="middle">K8S MLOPS</text>
 
   <!-- Primary verified metric -->
-  <text x="24" y="96" class="met" fill="#c42a66">3.47 ms 512x512 GEMM (77.4 GFLOP/s)</text>
-  <text x="24" y="116" class="sub" fill="#3c4656">125x over naive C · 11.4x over -O3 · ~70% OpenBLAS</text>
+  <text x="24" y="96" class="met" fill="#c42a66">0.80 Avg@1 RKE2 · 0.939 AC@1 RCAEval</text>
+  <text x="24" y="116" class="sub" fill="#3c4656">14-svc Kubernetes cluster · O(N+k^2) STA GNN</text>
 
   <line x1="24" y1="128" x2="476" y2="128" stroke="#c4ccda" stroke-dasharray="4 4"/>
 
   <!-- Mechanism + Honest Limit -->
-  <text x="24" y="147" class="build" fill="#0e121a">4x4 AVX2 FMA micro-kernel · L1/L2/L3 cache tiling</text>
-  <text x="24" y="165" class="lim" fill="#606c7e">Limit: single-threaded CPU; no GPU or batch GEMM</text>
+  <text x="24" y="147" class="build" fill="#0e121a">FastAPI · Prometheus · MLflow gate · Helm · ADWIN</text>
+  <text x="24" y="165" class="lim" fill="#606c7e">Limit: zero-shot drops on unseen Java code bugs</text>
 
   <!-- RPG segmented stat bar -->
   <rect x="24" y="174" width="8" height="7" rx="1" fill="#c42a66"/>
@@ -70,5 +70,5 @@
 
   <!-- Bottom action cue -->
   <line x1="20" y1="196" x2="480" y2="196" stroke="#c4ccda"/>
-  <text x="24" y="217" class="slot" fill="#3c4656">&gt; OPEN REPO // github.com/Wassbdr/matrix_simple</text>
+  <text x="24" y="217" class="slot" fill="#3c4656">&gt; OPEN REPO // github.com/Wassbdr/starca</text>
 </svg>

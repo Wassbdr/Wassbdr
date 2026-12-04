@@ -251,12 +251,12 @@ def draw_right_loadout(d: ImageDraw.ImageDraw, th: dict, fonts: dict, global_t: 
 
     by0 = y0 + 58
     if scene_idx == 0:
-        title = "BUILD 01 // COMPILERS, SIMD & FORMAL VERIFICATION"
+        title = "BUILD 01 // COMPILERS, VERIFICATION & K8S MLOPS"
         acc = th["cyan"]
         items = [
             ("sklearn2c", "0 / 283,523 mismatches · 3.3 KB Flash · 32 B RAM (M0+)", 0.98, th["cyan"]),
             ("slacheck", "108/108 infeasible caught · 0 false pos · ISSRE '26", 0.95, th["green"]),
-            ("matrix_simple", "3.47 ms 512x512 GEMM · 77.4 GFLOP/s · 125x vs naive", 0.88, th["pink"]),
+            ("starca", "0.80 Avg@1 RKE2 · STA GNN RCA + MLflow/Helm MLOps", 0.90, th["pink"]),
         ]
     elif scene_idx == 1:
         title = "BUILD 02 // CLINICAL NLP & KUBERNETES AIOPS"
